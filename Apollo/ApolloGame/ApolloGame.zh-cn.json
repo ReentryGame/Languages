@@ -184,10 +184,6 @@
     "Text": "设定速度增量为 英尺/秒. 将会显示新轨道的轨迹."
   },
   {
-    "Identifier": "BurnPlanner_Params_dV_Desc",
-    "Text": "设定速度增量为 英尺/秒. 将会显示新轨道的轨迹."
-  },
-  {
     "Identifier": "BurnPlanner_Params_Direction_Title",
     "Text": "燃烧方向"
   },
@@ -236,10 +232,6 @@
     "Text": "TLI 轨道转移燃烧计划"
   },
   {
-    "Identifier": "TLIPlanner_Title",
-    "Text": "TLI 轨道转移燃烧计划"
-  },
-  {
     "Identifier": "TLIPlanner_Exec",
     "Text": "执行"
   },
@@ -278,10 +270,6 @@
   {
     "Identifier": "TLIPlanner_Params_SOI_Title",
     "Text": "SOI 焦点角度"
-  },
-  {
-    "Identifier": "TLIPlanner_Params_SOI_Desc",
-    "Text": "当飞船进入月球重力影响范围时设定接近角度."
   },
   {
     "Identifier": "TLIPlanner_Params_SOI_Desc",
@@ -364,12 +352,12 @@
     "Text": "[手刹开启 - 按空格键释放]"
   },
   {
-    "Identifier": "LRV_Handbrake",
-    "Text": "[手刹开启 - 按空格键释放]"
-  },
-  {
     "Identifier": "LRV_EnterLRV",
     "Text": "进入 月球车"
+  },
+  {
+    "Identifier": "LRV_ExitLRV",
+    "Text": "离开载具"
   },
   {
     "Identifier": "LM_ReturnInside",
@@ -448,6 +436,10 @@
     "Text": "CSI 燃烧预定于 {0} MET ，速度增量 {1} 英尺每秒.LGC 已经更新. 运行 P30 设置并运行 P41执行."
   },
   {
+    "Identifier": "LunarAscent_CSI_N_BurnCalc",
+    "Text": "TPF 点火预定于 MET {0} 进行，ΔV 为 {1} fps。LGC 已更新。请运行 P30 进行设置，并运行 P41 执行点火。"
+  },
+  {
     "Identifier": "LunarAscent_AscentCalc1",
     "Text": "{0},  月球上升引擎设置为 {1}"
   },
@@ -457,15 +449,23 @@
   },
   {
     "Identifier": "BurnPlanner_SPSDeorbitBurn",
-    "Text": "{0}, 脱离轨道助推器点火设置为 {1}小时 {2}分 {3}秒, 速度增量 {4}英尺每秒 {5}"
+    "Text": "{0}，离轨制动的 SPS 点火时间为 {1}h {2}m {3}s，ΔV 为 {4} fps {5}。当前 REFSMMAT 下的点火姿态为 {6}。"
   },
   {
     "Identifier": "BurnPlanner_SPSBurn",
-    "Text": "{0}, 助推器点火设置为 {1}小时 {2}分 {3}秒, 速度增量 {4}英尺每秒 {5}."
+    "Text": "{0}，SPS 点火时间为 {1}h {2}m {3}s，ΔV 为 {4} fps {5}。当前 REFSMMAT 下的点火姿态为 {6}。请使用 P30，然后输入 V49E 机动至该姿态；或使用 P52 选项 1（姿态 0,0,0）将 IMU 对准新上行注入的首选 REFSMMAT。"
   },
   {
     "Identifier": "BurnPlanner_DPSBurn",
     "Text": "{0}, DPS点火设置为 {1}小时 {2}分 {3}秒, 速度增量 {4}英尺每秒 {5}."
+  },
+  {
+    "Identifier": "BurnPlanner_BurnData_AttCurr",
+    "Text": "点火姿态（当前）："
+  },
+  {
+    "Identifier": "BurnPlanner_BurnData_AttPref",
+    "Text": "点火姿态（首选）："
   },
   {
     "Identifier": "BurnPlanner_BurnDirRetrograde",
@@ -482,6 +482,10 @@
   {
     "Identifier": "BurnPlanner_BurnDirRadialOut",
     "Text": "径向向外"
+  },
+  {
+    "Identifier": "PDI_Requested",
+    "Text": "已收到 PDI 请求。我们正在计算弹道，数据就绪后会立即通知你。[此过程最长可能需要一分钟]"
   },
   {
     "Identifier": "PDI_Fail",
@@ -502,6 +506,10 @@
   {
     "Identifier": "PDI_Info3",
     "Text": "请输入着陆地点."
+  },
+  {
+    "Identifier": "PDI_SiteUpdate",
+    "Text": "PREFERRED（首选）标志已设为着陆点 REFSMMAT。可使用 P52 选项 1 进行对准。"
   },
   {
     "Identifier": "TEI_BurnCalc",
@@ -584,10 +592,6 @@
     "Text": "距离点火时间"
   },
   {
-    "Identifier": "BurnPlanner_BurnData_TimeToIgnition",
-    "Text": "距离点火时间"
-  },
-  {
     "Identifier": "BurnPlanner_BurnData_EstBurnT",
     "Text": "预计燃烧时长"
   },
@@ -625,15 +629,15 @@
   },
   {
     "Identifier": "TEIPlanner_Warning3",
-    "Text":"检查逃逸速度分数 输入点."
+    "Text": "检查逃逸速度分数 输入点."
   },
   {
     "Identifier": "TEIPlanner_Warning4",
-    "Text":"检查轨道偏心率. 圆化轨道需要TEI 机动."
+    "Text": "检查轨道偏心率. 圆化轨道需要TEI 机动."
   },
   {
     "Identifier": "MissionObjective_None",
-    "Text":"无."
+    "Text": "无."
   },
   {
     "Identifier": "MissionObjective_RogerToProceed",
@@ -730,6 +734,14 @@
   {
     "Identifier": "MissionObjective_CM_CheckIfAGC_Program_Value1_IsRunning",
     "Text": "运行 AGC 程序: "
+  },
+  {
+    "Identifier": "MissionObjective_AGCCheck_VerbValue1_NounValue2",
+    "Text": "在 AGC DSKY 上显示 Verb {0}、Noun {1}。"
+  },
+  {
+    "Identifier": "MissionObjective_LGCCheck_VerbValue1_NounValue2",
+    "Text": "在 LGC DSKY 上显示 Verb {0}、Noun {1}。"
   },
   {
     "Identifier": "MissionObjective_CM_IsApGreaterThan_Value1",
@@ -990,7 +1002,23 @@
   {
     "Identifier": "MissionObjective_LM_Orbit_TimeToPe_Value1",
     "Text": "等待倒计时 近地点 T-{0} 秒. 剩余时间: {1} 秒."
-   },
+  },
+  {
+    "Identifier": "MissionObjective_LM_Orbit_TimeToEI_Value1",
+    "Text": "等待到达 EI T-{0} 秒。剩余时间：{1} 秒。"
+  },
+  {
+    "Identifier": "MissionObjective_CM_DockingAlignmentWithLM_Value1",
+    "Text": "对准至 LM 对接锥 {0}° 范围内。当前角度为 {1}°。"
+  },
+  {
+    "Identifier": "MCC_SetTLMToAccept",
+    "Text": "请将 Uplink Telemetry（上行遥测，2 号面板）拨至 Accept 位，将 AGC 设为 P00，然后再试。"
+  },
+  {
+    "Identifier": "MCC_REFSMMATUplinked",
+    "Text": "正在上行注入 REFSMMAT。待 Uplink Acty（上行活动）指示灯熄灭后，使用 P52 选项 1 进行对准。"
+  },
   {
     "Identifier": "RadioCommMenu_RadioCheck",
     "Text": "通讯检查"
@@ -1076,7 +1104,623 @@
     "Text": "登月舱和指令舱连接状态下执行大气层再入."
   },
   {
-    "Identifier": "GameOverReason_LMEntry",
-    "Text": "登月舱和指令舱连接状态下执行大气层再入."
+    "Identifier": "BurnPlanner_UplinkPreferred",
+    "Text": "（可选）IMU：设为首选"
+  },
+  {
+    "Identifier": "BurnPlanner_CommsPreferredSet",
+    "Text": "已设定首选点火方向，请在请求点火前使用 P52 选项 1 校准陀螺仪。执行此操作请将 ORDEAL 设为 INRTL，并在 DSKY 上输入 V37E 52E V22E +1E PRO PRO。"
+  },
+  {
+    "Identifier": "RadioCommReq_MissionTimeSync",
+    "Text": "任务计时器已与地面任务时间同步。"
+  },
+  {
+    "Identifier": "CommTools_SyncMetTimers",
+    "Text": "同步 MET 计时器"
+  },
+  {
+    "Identifier": "UI_CloseHatch",
+    "Text": "关闭舱门"
+  },
+  {
+    "Identifier": "UI_OpenHatch",
+    "Text": "打开舱门"
+  },
+  {
+    "Identifier": "CrewMembers_Title",
+    "Text": "乘组成员"
+  },
+  {
+    "Identifier": "ViewSelector_HowHelp",
+    "Text": "需要什么协助？"
+  },
+  {
+    "Identifier": "ViewSelector_Crew",
+    "Text": "乘组"
+  },
+  {
+    "Identifier": "ViewSelector_ManageCrew",
+    "Text": "乘组管理"
+  },
+  {
+    "Identifier": "CrewMembers_OnBoard",
+    "Text": "舱内乘组"
+  },
+  {
+    "Identifier": "CrewMembers_AutoCirc",
+    "Text": "CSM 自动圆化轨道"
+  },
+  {
+    "Identifier": "CrewMembers_CSMPower",
+    "Text": "请求 CMP 为 LM 供电"
+  },
+  {
+    "Identifier": "CrewMembers_LandingAid",
+    "Text": "着陆点指示器 (LPD)"
+  },
+  {
+    "Identifier": "CrewMembers_SlewAid",
+    "Text": "交会雷达 (RR) 指向辅助"
+  },
+  {
+    "Identifier": "CrewMembers_DockingAid",
+    "Text": "CSM/LM 对接辅助"
+  },
+  {
+    "Identifier": "CrewMembers_LMCrewMnvr",
+    "Text": "LM 乘组：姿态机动"
+  },
+  {
+    "Identifier": "CrewMembers_Ground",
+    "Text": "地面控制"
+  },
+  {
+    "Identifier": "CrewMembers_REFSMMAT",
+    "Text": "请求 REFSMMAT"
+  },
+  {
+    "Identifier": "CrewMembers_PADs",
+    "Text": "请求 PAD 与图表"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_Info",
+    "Text": "此页面用于管理乘组成员。如果载入的存档版本早于 0.84，越权转移开关将默认开启，允许你在 CSM/LM 未对接或舱门未打开时移动乘员。"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_Override",
+    "Text": "越权转移"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_Commander",
+    "Text": "指令长"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_InTheCSM",
+    "Text": "位于 CSM 内"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_InTheLM",
+    "Text": "位于 LM 内"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_InEVASuit",
+    "Text": "穿着舱外航天服"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_CMP",
+    "Text": "指令舱驾驶员"
+  },
+  {
+    "Identifier": "CrewMembers_ManageCrew_LMP",
+    "Text": "登月舱驾驶员"
+  },
+  {
+    "Identifier": "CrewMembers_LPD_Desc",
+    "Text": "在月球下降的最后阶段，我将为你提供关键的下降信息。从 P64 到触月，我会持续向你播报高度、下降速率、所选燃料箱的余量，以及通过着陆点指示器 (LPD) 观测到的着陆点位置。\n\nLPD 俯仰角对应着陆点在舷窗垂直刻度上的位置，LPD 偏航角对应其在水平轴上的位置。上方舷窗上的红点对应的 LPD 俯仰角为 10 度，偏航角为 0 度。\n\n信息将每 10 秒更新一次。"
+  },
+  {
+    "Identifier": "CrewMembers_Toggle",
+    "Text": "开关"
+  },
+  {
+    "Identifier": "CrewMembers_RR_Desc",
+    "Text": "此功能可辅助你转动交会雷达 (RR) 以瞄准 CSM。当 RR 模式选择器设为 SLEW 位时，LMP 会告诉你需要将天线轴角和耳轴角转动多少度才能锁定 CSM。"
+  },
+  {
+    "Identifier": "CrewMembers_DockingAid_Desc",
+    "Text": "此对接辅助功能会向你播报与 LM/CSM 之间的距离。"
+  },
+  {
+    "Identifier": "CrewMembers_PowerLM_Desc",
+    "Text": "CMP 将配置 CSM，通过对接脐带电缆为 LM 供电。"
+  },
+  {
+    "Identifier": "CrewMembers_AutoCirc_Desc",
+    "Text": "CMP 将自动把轨道圆化至当前近拱点 (Pe) 与远拱点 (Ap) 之间的某个高度。"
+  },
+  {
+    "Identifier": "CrewMembers_LMCrewMnvr_Desc",
+    "Text": "请求 LM 乘组操纵登月舱，以指定的相对角度面向 CSM。"
+  },
+  {
+    "Identifier": "CrewMembers_LMCrewMnvr_CsmAtt_Desc",
+    "Text": "请求 LM 乘组将登月舱姿态与 CSM 姿态对齐。"
+  },
+  {
+    "Identifier": "CrewMembers_REFSMMAT_Desc",
+    "Text": "这些功能将向地面请求上行注入 REFSMMAT。请确保 2 号面板上的 Uplink Telemetry（上行遥测）已设为 Accept 位。上行注入完成后，请使用 P52 选项 1 对准 IMU。"
+  },
+  {
+    "Identifier": "CrewMembers_REFSMMAT_PTC_Desc",
+    "Text": "PTC REFSMMAT：\n这会将 IMU 对准黄道面及 TEI 交点处的地月连线。"
+  },
+  {
+    "Identifier": "CrewMembers_REFSMMAT_PTC_Request",
+    "Text": "请求 PTC REFSMMAT"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Desc",
+    "Text": "预先建议数据 (PAD) 与表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Forms",
+    "Text": "表格\n这些选项将打开包含所选表格的界面。请求 PAD 或数据时，数据的排列顺序将与所选表格一致。你可以使用铅笔工具在表格上填写并记录数据。"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_CommandModule",
+    "Text": "指令舱："
+  },
+  {
+    "Identifier": "CrewMembers_PADs_CSM_P52",
+    "Text": "打开 P52 IMU 重对准表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_CSM_P30",
+    "Text": "打开 P30 机动 PAD 表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_CSM_P37",
+    "Text": "打开 P37 区块数据 PAD 表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_CSM_TLI",
+    "Text": "打开 TLI PAD 表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_CSM_Entry",
+    "Text": "打开再入 PAD 表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_LM",
+    "Text": "登月舱："
+  },
+  {
+    "Identifier": "CrewMembers_PADs_LM_P30",
+    "Text": "打开 P30 机动 PAD 表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_LM_Ascent",
+    "Text": "打开月球上升 PAD 表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_LM_DockedIMUCoarseAlign",
+    "Text": "打开 LM 对接状态 IMU 粗对准表格"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_General",
+    "Text": "通用："
+  },
+  {
+    "Identifier": "CrewMembers_PADs_BlankPaper",
+    "Text": "打开空白记录纸"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_IMURealign",
+    "Text": "IMU 重对准\nP52 用于重新对准 IMU。使用此功能请求当前任务时间的 IMU 重对准数据。"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_RequestIMURealign",
+    "Text": "P52：IMU 重对准"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Circulation_Desc",
+    "Text": "CSM SPS 轨道圆化点火 PAD\n这些 PAD 用于规划在 Ap 或 Pe 处进行的轨道圆化点火。"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Circulation_ReqPeBurn",
+    "Text": "P30 机动：在 Pe 圆化轨道"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Circulation_ReqApBurn",
+    "Text": "P30 机动：在 Ap 圆化轨道"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_RndzSkylab_Desc",
+    "Text": "天空实验室交会 PAD\n用于计算与天空实验室进行交会点火所需的 PAD。"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_RndzSkylab_Request",
+    "Text": "P30 机动：与天空实验室交会"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Entry_Desc",
+    "Text": "月球/地球再入 PAD\n此 PAD 用于引导飞船安全穿过大气层返回地球，包含准备大气层再入所需的全部数据。"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Entry_Request",
+    "Text": "请求再入 PAD"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Charts",
+    "Text": "图表"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Charts_CSMSkylabRndzPlot",
+    "Text": "交会曲线图：CSM / 天空实验室"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_Charts_CSMLMRndzPlot",
+    "Text": "交会曲线图：CSM / LM（月球轨道）"
+  },
+  {
+    "Identifier": "CrewMembers_PADs_LM_PDI",
+    "Text": "打开 PDI PAD 表格"
+  },
+  {
+    "Identifier": "Debrief_KPI_CryoO2T1",
+    "Text": "低温液氧箱 1"
+  },
+  {
+    "Identifier": "Debrief_KPI_CryoO2T2",
+    "Text": "低温液氧箱 2"
+  },
+  {
+    "Identifier": "Debrief_KPI_CryoH2T1",
+    "Text": "低温液氢箱 1"
+  },
+  {
+    "Identifier": "Debrief_KPI_CryoH2T2",
+    "Text": "低温液氢箱 2"
+  },
+  {
+    "Identifier": "Debrief_KPI_DescentGvsIV",
+    "Text": "下降过载 x 惯性速度"
+  },
+  {
+    "Identifier": "Debrief_KPI_DescentGs",
+    "Text": "下降过载"
+  },
+  {
+    "Identifier": "Debrief_KPI_DescentAlt",
+    "Text": "下降高度"
+  },
+  {
+    "Identifier": "Debrief_KPI_PDIVI",
+    "Text": "PDI 惯性速度"
+  },
+  {
+    "Identifier": "Debrief_KPI_PDIVIfts",
+    "Text": "PDI 惯性速度 (ft/s)"
+  },
+  {
+    "Identifier": "Debrief_KPI_PDIAlt",
+    "Text": "PDI 高度 (ft)"
+  },
+  {
+    "Identifier": "Debrief_KPI_AscentWT",
+    "Text": "上升段 WT"
+  },
+  {
+    "Identifier": "Debrief_KPI_AscentPitch",
+    "Text": "上升俯仰角"
+  },
+  {
+    "Identifier": "Debrief_KPI_AscentGs",
+    "Text": "上升过载"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_MainChute",
+    "Text": "主降落伞已展开"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_DrogueChute",
+    "Text": "引导伞已展开"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_FirstLMIngress",
+    "Text": "首次进入登月舱"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Maxq",
+    "Text": "最大动压 (Max-Q)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Event_SIC_IsIECO",
+    "Text": "S-IC：中央发动机熄火 (IECO)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Event_SIC_IsOECO",
+    "Text": "S-IC：外侧发动机熄火 (OECO)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Event_SII_IsIECO",
+    "Text": "S-II：中央发动机熄火 (IECO)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Event_SII_IsOECO",
+    "Text": "S-II：外侧发动机熄火 (OECO)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Event_TowerJettison",
+    "Text": "发射逃逸塔抛离"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_LunarAscent_DockedWithCSM",
+    "Text": "月球上升：已与 CSM 对接"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_LunarAscent_APSBurnComplete",
+    "Text": "月球上升：APS 点火完成"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_LunarStay_WalkOnMoon",
+    "Text": "月面停留：舱外活动 (EVA)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_LunarLanding",
+    "Text": "月面着陆"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_TrajectoryEarthSOI",
+    "Text": "进入地球影响球 (SOI)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_TrajectoryLunarSOI",
+    "Text": "进入月球影响球 (SOI)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_TLICompleted",
+    "Text": "地月转移入射 (TLI) 完成"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_LunarAscentStarted",
+    "Text": "月球上升：APS 点火"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_SPSBurnPlanned",
+    "Text": "已规划 SPS 点火，TIG {0}，dV={1} ft/s"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_DPSBurnPlanned",
+    "Text": "已规划 DPS 点火，TIG {0}，dV={1} ft/s"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_SPSBurnCompleted",
+    "Text": "SPS 点火：dV={0} ft/s，Ap={1} nmi R，Pe={2} nmi R，i={3}°"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_DPSBurnCompleted",
+    "Text": "SPS 点火：dV={0} ft/s，Ap={1} nmi R，Pe={2} nmi R，i={3}°"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_TLIIgnition",
+    "Text": "地月转移入射 (TLI) 点火"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_UndockedWithLM",
+    "Text": "已与 LM 分离解锁"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_FirstLMDocking",
+    "Text": "已与 LM 对接：TD&E 完成"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_DockedWithLM",
+    "Text": "已与 LM 对接"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_PDIStarted",
+    "Text": "月球动力下降开始"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RollProgram",
+    "Text": "滚转程序"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Stage_SIC",
+    "Text": "级间分离：S-IC"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Stage_SII",
+    "Text": "级间分离：S-II"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Stage_SIVB",
+    "Text": "级间分离：S-IVB"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Stage_SM",
+    "Text": "级间分离：SM/CM"
+  },
+  {
+    "Identifier": "CrewMembers_Cockpit",
+    "Text": "座舱"
+  },
+  {
+    "Identifier": "CrewMembers_CockpitEq_Title",
+    "Text": "座舱设备"
+  },
+  {
+    "Identifier": "CrewMembers_Cockpit_CueCards",
+    "Text": "提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_1",
+    "Text": "开关 AC PWR（交流电源）提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_2",
+    "Text": "开关 SM Eq（服务舱设备）提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_3",
+    "Text": "开关土星 5 号助推提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_4",
+    "Text": "开关 CDR 助推段中止提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_5",
+    "Text": "开关 LMP 助推段中止提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_6",
+    "Text": "开关 TLI 提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_7",
+    "Text": "开关标准 TLI 1 提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_8",
+    "Text": "开关 TD&E 提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_9",
+    "Text": "开关 TD&E（续）提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_10",
+    "Text": "开关解锁分离提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_11",
+    "Text": "开关 SPS 点火提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_12",
+    "Text": "开关 SPS 点火（续）提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_13",
+    "Text": "开关再入提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_14",
+    "Text": "开关 SPS 点火规则提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_15",
+    "Text": "开关 LOI 限制提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_16",
+    "Text": "开关 EPS/ECS 中止提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_17",
+    "Text": "开关 CM 着陆提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_18",
+    "Text": "开关 CM 着陆（10000 英尺）提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_19",
+    "Text": "开关 CSM DAP 设置提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_20",
+    "Text": "开关 CSM 入轨提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_A13NoSign",
+    "Text": "开关阿波罗 13 号“NO”标志牌"
+  },
+  {
+    "Identifier": "CrewMembers_CueCard_LM_1",
+    "Text": "开关 LM 警告灯提示卡"
+  },
+  {
+    "Identifier": "CrewMembers_ToggleVelcro",
+    "Text": "开关魔术贴固定带"
+  },
+  {
+    "Identifier": "VROptics_VRCursorInstructions1",
+    "Text": "{0}/{1}：转动光学瞄准镜"
+  },
+  {
+    "Identifier": "VROptics_VRCursorInstructions2",
+    "Text": "{0}：退出光学瞄准镜"
+  },
+  {
+    "Identifier": "VROptics_VRCursorInstructions3",
+    "Text": "{0}：切换光学目镜"
+  },
+  {
+    "Identifier": "VROptics_VRCursorInstructions4",
+    "Text": "{0}：标记 (Mark)"
+  },
+  {
+    "Identifier": "VROptics_VRCursorInstructions5",
+    "Text": "{0}：取消标记 (Reject Mark)"
+  },
+  {
+    "Identifier": "VROptics_MotionControllerInstructions1",
+    "Text": "右摇杆：移动瞄准镜\n切换通信键：切换瞄准镜\n左扳机：退出瞄准镜\n左手交互键：标记 (Mark)\n右手交互键：取消标记"
+  },
+  {
+    "Identifier": "CrewMembers_Cockpit_WindowShields",
+    "Text": "舷窗遮光板"
+  },
+  {
+    "Identifier": "CrewMembers_WindowShield_RNDZ_LH",
+    "Text": "左前交会窗 (CDR)"
+  },
+  {
+    "Identifier": "CrewMembers_WindowShield_RNDZ_RH",
+    "Text": "右前交会窗 (CMP)"
+  },
+  {
+    "Identifier": "CrewMembers_WindowShield_Side_LH",
+    "Text": "左侧窗 (CDR)"
+  },
+  {
+    "Identifier": "CrewMembers_WindowShield_Side_RH",
+    "Text": "右侧窗 (CDR)"
+  },
+  {
+    "Identifier": "CrewMembers_WindowShield_Hatch",
+    "Text": "舱门舷窗"
+  },
+  {
+    "Identifier": "BurnPlanner_TimeOfSMSep",
+    "Text": "CM/SM 分离时间：{0}"
+  },
+  {
+    "Identifier": "TEIPlanner_BurnParams_BurnWindowOffset",
+    "Text": "轨道圈次偏移（0 - 5 圈）"
+  },
+  {
+    "Identifier": "TEIPlanner_BurnParams_BurnWindowOffsetNext",
+    "Text": "下次过点"
+  },
+  {
+    "Identifier": "TEIPlanner_BurnParams_BurnWindowOffsetFuture",
+    "Text": "+{0} 圈"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_CO2AbsElemAReplaceA",
+    "Text": "已更换二氧化碳吸收罐 A"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_CO2AbsElemAReplaceB",
+    "Text": "已更换二氧化碳吸收罐 B"
+  },
+  {
+    "Identifier": "PDI_LandingRadarNotPowered",
+    "Text": "请检查着陆雷达，它目前工作异常。确认是否已通电？请检查 11 号面板上的 PGNS: LDG RDR 断路器是否已闭合。"
   }
 ]

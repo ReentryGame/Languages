@@ -20,6 +20,10 @@
     "Text": "舷窗视角"
   },
   {
+    "Identifier": "ViewSelector_NavigationReticle",
+    "Text": "导航十字准线"
+  },
+  {
     "Identifier": "CommReq_RadioCheck",
     "Text": "通讯检查"
   },
@@ -68,6 +72,10 @@
     "Text": "高度数据"
   },
   {
+    "Identifier": "CommReq_CrewMembers",
+    "Text": "任务工具"
+  },
+  {
     "Identifier": "Radio_NegativeClockCheck",
     "Text": "停! 线路仍然连接."
   },
@@ -86,6 +94,10 @@
   {
     "Identifier": "Radio_TempCheck",
     "Text": "{0}, 当前温度良好."
+  },
+  {
+    "Identifier": "Radio_TempCheckIssues",
+    "Text": "{0}，部分温度读数似乎超出了正常刻度范围。{1}"
   },
   {
     "Identifier": "Radio_AltCheck_OnPad",
@@ -126,6 +138,14 @@
   {
     "Identifier": "MissionObjective_State_SECO",
     "Text": "等待 SECO."
+  },
+  {
+    "Identifier": "MissionObjective_HoldCountdown",
+    "Text": "点击 HOLD COUNTDOWN（暂停倒计时）功能气泡。"
+  },
+  {
+    "Identifier": "MissionObjective_ResumeCountdown",
+    "Text": "点击 RESUME COUNTDOWN（恢复倒计时）功能气泡。"
   },
   {
     "Identifier": "MissionObjective_Separation_Tower",
@@ -266,5 +286,189 @@
   {
     "Identifier": "RadioCommReq_ResumeCountdownButtonLabel",
     "Text": "暂停倒计时"
+  },
+  {
+    "Identifier": "RadioMessage_StartingAbortCapability",
+    "Text": "中止能力检查已启动。Abort（中止）指示灯应点亮，且电流表读数应出现峰值。"
+  },
+  {
+    "Identifier": "RadioMessage_AbortCapabilityNotStarted",
+    "Text": "无法启动中止能力检查。请确保火工品已处于预位 (ARM) 状态。"
+  },
+  {
+    "Identifier": "RadioMessage_AbortCapabilityComplete",
+    "Text": "中止能力检查已完成。"
+  },
+  {
+    "Identifier": "RadioMessage_SwitchToInternalPower",
+    "Text": "已断开运载火箭的脐带电源，你现在正使用内部电源供电。"
+  },
+  {
+    "Identifier": "Radio_TempCheckIssue_EvapH2OLow",
+    "Text": "蒸发器水量偏低。"
+  },
+  {
+    "Identifier": "Radio_TempCheckIssue_SuitLow",
+    "Text": "航天服温度偏低。"
+  },
+  {
+    "Identifier": "Radio_TempCheckIssue_SuitHigh",
+    "Text": "航天服温度偏高。"
+  },
+  {
+    "Identifier": "Radio_TempCheckIssue_CabinLow",
+    "Text": "座舱温度偏低。"
+  },
+  {
+    "Identifier": "Radio_TempCheckIssue_CabinHigh",
+    "Text": "座舱温度偏高。"
+  },
+  {
+    "Identifier": "Radio_TempCheckIssue_CabinFanOff",
+    "Text": "座舱风扇已关闭。请将其打开，以将空气送入热交换器。"
+  },
+  {
+    "Identifier": "MissionTools_Title",
+    "Text": "需要什么协助？"
+  },
+  {
+    "Identifier": "MissionTools_Eq",
+    "Text": "设备"
+  },
+  {
+    "Identifier": "MissionTools_OpenEqMenu",
+    "Text": "开关设备"
+  },
+  {
+    "Identifier": "MissionTools_FormsSheets",
+    "Text": "表格/记录纸"
+  },
+  {
+    "Identifier": "MissionTools_OpenDataForms",
+    "Text": "数据表格"
+  },
+  {
+    "Identifier": "MissionTools_DataForms_Title",
+    "Text": "数据表格"
+  },
+  {
+    "Identifier": "MissionTools_DataForms_Desc",
+    "Text": "表格\n这些选项将打开包含所选表格的界面。你可以使用铅笔工具在表格上填写并记录数据。"
+  },
+  {
+    "Identifier": "MissionTools_DataForms_RetroSeqMA6",
+    "Text": "MA-6：制动时序表"
+  },
+  {
+    "Identifier": "MissionTools_DataForms_30MinReport",
+    "Text": "MA-6：30 分钟报告"
+  },
+  {
+    "Identifier": "MissionTools_DataForms_Sheets",
+    "Text": "记录纸\n各类记录纸可用于记笔记、绘图和收集数据。"
+  },
+  {
+    "Identifier": "MissionTools_DataForms_BlankPaper",
+    "Text": "空白记录纸"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_Title",
+    "Text": "座舱设备"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_MA6",
+    "Text": "水星-宇宙神 6 号设备\nMA-6 设备包含 MA-6 任务期间所需的各类物品，即视力测试卡和制动时序表。你可以单独开关它们。"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_MA6_RetroSeq",
+    "Text": "MA-6：制动时序表"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_VisionTests",
+    "Text": "MA-6：视力测试卡"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_FlightPlanMA6",
+    "Text": "MA-6：飞行中计划"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_NavRet",
+    "Text": "导航十字准线\n导航十字准线可用于将飞船姿态与地平线对齐。"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_ToggleNavRet",
+    "Text": "导航十字准线"
+  },
+  {
+    "Identifier": "Debrief_KPI_ManFuel",
+    "Text": "手动燃料"
+  },
+  {
+    "Identifier": "Debrief_KPI_AutoFuel",
+    "Text": "自动燃料"
+  },
+  {
+    "Identifier": "Debrief_KPI_O2T1",
+    "Text": "氧气箱 1"
+  },
+  {
+    "Identifier": "Debrief_KPI_O2T2",
+    "Text": "氧气箱 2"
+  },
+  {
+    "Identifier": "Debrief_KPI_FuelConsumption_AutoFuel",
+    "Text": "自动燃料"
+  },
+  {
+    "Identifier": "Debrief_KPI_FuelConsumption_ManualFuel",
+    "Text": "手动燃料"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_StaginAtlasBooster",
+    "Text": "级间分离：宇宙神助推器"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Staging_AtlasLV",
+    "Text": "级间分离：宇宙神运载火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Staging_Retros",
+    "Text": "级间分离：制动火箭包"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_MECO",
+    "Text": "主发动机熄火 (MECO)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_TowerJett",
+    "Text": "发射逃逸系统 (LES) 抛离"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RetroNo1",
+    "Text": "1 号制动火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RetroNo2",
+    "Text": "2 号制动火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RetroNo3",
+    "Text": "3 号制动火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_MainChutes",
+    "Text": "主降落伞"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_ReserveChutes",
+    "Text": "备用降落伞"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_DrogueChutes",
+    "Text": "引导伞"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Staging_RedstoneLV",
+    "Text": "级间分离：红石运载火箭"
   }
 ]

@@ -1,994 +1,1594 @@
 [
-    {
-      "Identifier": "ContextMenu_MainMenu",
-      "Text": "主菜单"
-    },
-    {
-      "Identifier": "ContextMenu_Academy",
-      "Text": "入门教程"
-    },
-    {
-      "Identifier": "ContextMenu_MissionControl",
-      "Text": "任务控制中心（多人在线模式）"
-    },
-    {
-      "Identifier": "ContextMenu_Profile",
-      "Text": "宇航员档案"
-    },
-    {
-      "Identifier": "ContextMenu_LoadState",
-      "Text": "载入存档"
-    },
-    {
-      "Identifier": "ContextMenu_Settings",
-      "Text": "系统设置"
-    },
-    {
-      "Identifier": "ContextMenu_Missions",
-      "Text": "航天任务（单次）"
-    },
-    {
-      "Identifier": "ContextMenu_Campaigns",
-      "Text": "航天任务（连续）"
-    },
-    {
-      "Identifier": "ContextMenu_Mercury",
-      "Text": "水星计划"
-    },
-    {
-      "Identifier": "ContextMenu_Gemini",
-      "Text": "双子星计划"
-    },
-    {
-      "Identifier": "ContextMenu_Apollo",
-      "Text": "阿波罗计划"
-    },
-    {
-      "Identifier": "ContextMenu_Credits",
-      "Text": "制作组"
-    },
-    {
-      "Identifier": "ContextMenu_WorkshopMission",
-      "Text": "创意工坊任务"
-    },
-    {
-      "Identifier": "MainMenuItem_Academy",
-      "Text": "入门教程"
-    },
-    {
-      "Identifier": "MainMenuItem_Missions",
-      "Text": "航天任务（单次）"
-    },
-    {
-      "Identifier": "MainMenuItem_Campaigns",
-      "Text": "航天任务（连续）"
-    },
-    {
-      "Identifier": "MainMenuItem_LoadState",
-      "Text": "载入存档"
-    },
-    {
-      "Identifier": "MainMenuItem_MissionControl",
-      "Text": "任务控制中心（多人在线模式）"
-    },
-    {
-      "Identifier": "MainMenuItem_Challenges",
-      "Text": "挑战特定任务"
-    },
-    {
-      "Identifier": "MainMenuItem_Exhibitions",
-      "Text": "航天器展馆"
-    },
-    {
-      "Identifier": "MainMenuItem_Profile",
-      "Text": "宇航员档案"
-    },
-    {
-      "Identifier": "MainMenuItem_Settings",
-      "Text": "设置"
-    },
-    {
-      "Identifier": "MainMenuItem_Credits",
-      "Text": "制作组"
-    },
-    {
-      "Identifier": "MainMenuItem_Workshop",
-      "Text": "创意工坊"
-    },
-    {
-      "Identifier": "MainMenuItem_Contribute",
-      "Text": "志愿者贡献"
-    },
-    {
-      "Identifier": "MainMenuItem_DevJournal",
-      "Text": "开发日志"
-    },
-    {
-      "Identifier": "MainMenuItem_UpdateNotes",
-      "Text": "升级日志"
-    },
-    {
-      "Identifier": "MainMenuItem_Exit",
-      "Text": "退出"
-    },
-    {
-      "Identifier": "AcademyMenu_ButtonManuals",
-      "Text": "手册（网页版）\n"
-    },
-    {
-      "Identifier": "AcademyMenu_ButtonBasicTheory",
-      "Text": "基础理论"
-    },
-    {
-      "Identifier": "AcademyMenu_ButtonMercuryTutorials",
-      "Text": "水星计划教程"
-    },
-    {
-      "Identifier": "AcademyMenu_ButtonGeminiTutorials",
-      "Text": "双子星计划教程"
-    },
-    {
-      "Identifier": "AcademyMenu_ButtonApolloTutorials",
-      "Text": "阿波罗计划教程"
-    },
-    {
-      "Identifier": "AcademyMenu_ButtonLunarModuleTutorials",
-      "Text": "登月舱任务教程"
-    },
-    {
-      "Identifier": "AcademyMenu_ButtonDiscord",
-      "Text": "加入我们的DISCORD"
-    },
-    {
-      "Identifier": "MissionsMenu_ButtonMercury",
-      "Text": "水星计划"
-    },
-    {
-      "Identifier": "MissionsMenu_ButtonGemini",
-      "Text": "双子座计划"
-    },
-    {
-      "Identifier": "MissionsMenu_ButtonApollo",
-      "Text": "阿波罗计划"
-    },
-    {
-      "Identifier": "MissionsMenu_FreePlay",
-      "Text": "自由游玩"
-    },
-    {
-      "Identifier": "MissionsMenu_Scenarios",
-      "Text": "特定剧本"
-    },
-    {
-      "Identifier": "MissionsMenu_Historic",
-      "Text": "历史任务"
-    },
-    {
-      "Identifier": "MissionsMenu_MissionControlLive",
-      "Text": "联机任务控制中心"
-    },
-    {
-      "Identifier": "MissionsMenu_Custom",
-      "Text": "自定义任务"
-    },
-    {
-      "Identifier": "MissionsMenu_Create",
-      "Text": "创建新任务"
-    },
-    {
-      "Identifier": "ProgramInfo_Mercury",
-      "Text": "水星计划是美国的第一个太空计划，旨在安全的将宇航员送入轨道并返回地球。\n"
-    },
-    {
-      "Identifier": "ProgramInfo_Gemini",
-      "Text": "双子星计划是美国的第二个航天项目，并为登月创造条件。"
-    },
-    {
-      "Identifier": "ProgramInfo_Apollo",
-      "Text": "阿波罗计划是最终将人类送上月球的太空计划。"
-    },
-    {
-      "Identifier": "ProgramInfo_MCC",
-      "Text": "水星计划联机任务控制中心是多人参与的任务控制模组。"
-    },
-    {
-      "Identifier": "ProgramInfo_MOCR",
-      "Text": "联机任务控制中心是支持多人参与阿波罗任务的模式。\n"
-    },
-    {
-      "Identifier": "Profile_PlayerName",
-      "Text": "宇航员名称"
-    },
-    {
-      "Identifier": "Profile_CapsuleName",
-      "Text": "太空舱名称"
-    },
-    {
-      "Identifier": "Profile_CharacterEditor",
-      "Text": "角色编辑器"
-    },
-    {
-      "Identifier": "Profile_FlightTime",
-      "Text": "飞行时间"
-    },
-    {
-      "Identifier": "Profile_Online",
-      "Text": "多人游戏得分"
-    },
-    {
-      "Identifier": "Profile_SkillMercuryAstonaut",
-      "Text": "水星计划 航天员"
-    },
-    {
-      "Identifier": "Profile_SkillCSMAstonaut",
-      "Text": "指令舱 航天员"
-    },
-    {
-      "Identifier": "Profile_SkillLMAstonaut",
-      "Text": "登月舱 航天员"
-    },
-    {
-      "Identifier": "Profile_SkillMercuryController",
-      "Text": "水星计划 地面指挥员"
-    },
-    {
-      "Identifier": "Profile_SkillApolloController",
-      "Text": "阿波罗计划 地面指挥员"
-    },
-    {
-      "Identifier": "GeneralBackButton",
-      "Text": "返回"
-    },
-    {
-      "Identifier": "Settings_Effects",
-      "Text": "特效"
-    },
-    {
-      "Identifier": "Settings_Language",
-      "Text": "语言"
-    },
-    {
-      "Identifier": "Settings_RealismSettings",
-      "Text": "真实性设置"
-    },
-    {
-      "Identifier": "Settings_Checklists",
-      "Text": "检查清单"
-    },
-    {
-      "Identifier": "Settings_ChecklistsDesc",
-      "Text": "警告: 此操作将恢复检查清单至默认状态。如果你对默认检查单做过调整，请提前进行备份。\n你的自建检查单将会受到影响."
-    },
-    {
-      "Identifier": "Settings_ResetDefaultChecklists",
-      "Text": "重置默认清单"
-    },
-    {
-      "Identifier": "Settings_ToggleAutoChecklistReset",
-      "Text": "自动检查默认清单变更"
-    },
-    {
-      "Identifier": "Settings_PanelStates",
-      "Text": "仪表面板设置"
-    },
-    {
-      "Identifier": "Settings_PanelStatesDesc",
-      "Text": "警告：所有默认面板设置将恢复初始设定。如果默认面板设定有所更改，请提前进行备份。玩家自建面板设置将不受影响。"
-    },
-    {
-      "Identifier": "Settings_PanelStatesReset",
-      "Text": "重置默认仪表面板设置"
-    },
-    {
-      "Identifier": "Settings_InputControls",
-      "Text": "输入控制器（键盘，鼠标，摇杆）"
-    },
-    {
-      "Identifier": "Settings_EarthTextures",
-      "Text": "地表纹理"
-    },
-    {
-      "Identifier": "Settings_Audio",
-      "Text": "音频"
-    },
-    {
-      "Identifier": "Settings_AudioMusic",
-      "Text": "音乐"
-    },
-    {
-      "Identifier": "Settings_AudioSFX",
-      "Text": "音效"
-    },
-    {
-      "Identifier": "Settings_AudioCabinNoise",
-      "Text": "舱内噪音"
-    },
-    {
-      "Identifier": "Settings_ToggleEnableSFXDSKYRelayClicking",
-      "Text": "DSKY 连续点击"
-    },
-    {
-      "Identifier": "Settings_TrackIR",
-      "Text": "头瞄"
-    },
-    {
-      "Identifier": "Settings_Autosave",
-      "Text": "自动保存"
-    },
-    {
-      "Identifier": "Settings_AutosaveDesc",
-      "Text": "在轨道交汇，登月SOI和PDI阶段进行自动保存"
-    },
-    {
-      "Identifier": "Settings_ToggleAutosave",
-      "Text": "启用自动保存"
-    },
-    {
-      "Identifier": "Settings_ToggleTrackIR",
-      "Text": "使用 NaturalPoint 头瞄"
-    },
-    {
-      "Identifier": "Settings_VirtualReality",
-      "Text": "虚拟现实（试验性）"
-    },
-    {
-      "Identifier": "Settings_VirtualRealityDesc",
-      "Text": "当前的虚拟现实技术支持仍然是试验性的。阿波罗计划在运行时仍然不完善且受到硬件限制。"
-    },
-    {
-      "Identifier": "Settings_ToggleEnableVirtualReality",
-      "Text": "开启 VR"
-    },
-    {
-      "Identifier": "Settings_ToggleEnableVRBurnHaptics",
-      "Text": "开启VR控制器震动（点火燃烧时）"
-    },
-    {
-      "Identifier": "Settings_ToggleEnableVRGazeCursor",
-      "Text": "使用凝视光标而非运动控制器（早期开发测试）\n"
-    },
-    {
-      "Identifier": "Settings_ToggleEnableVRSubtitles",
-      "Text": "开启任务对话字幕"
-    },
-    {
-      "Identifier": "Settings_Data",
-      "Text": "数据"
-    },
-    {
-      "Identifier": "Settings_DataDesc",
-      "Text": "警告：将会清除所有用户数据，例如设置、进度、在空时间等，并无法恢复。"
-    },
-    {
-      "Identifier": "Settings_ClearData",
-      "Text": "清除所有玩家数据"
-    },
-    {
-      "Identifier": "Settings_OutputLive",
-      "Text": "计算机实时输出反馈"
-    },
-    {
-      "Identifier": "Settings_OutputLiveDesc",
-      "Text": "将实时输出OBC，AGC和LGC面板数据至输出文件夹的指定文件（位于Reentry的AppData文件夹内）。能够在外部显示器上显示数据（例如loT）"
-    },
-    {
-      "Identifier": "Settings_ToggleOutputLive",
-      "Text": "开启实况反馈"
-    },
-    {
-      "Identifier": "Settings_FunctionalCursor",
-      "Text": "座舱光标"
-    },
-    {
-      "Identifier": "Settings_Toggle3DClouds",
-      "Text": "启用试验性的3D云层"
-    },
-    {
-      "Identifier": "Settings_FunctionalCursorDesc",
-      "Text": "座舱光标将取代鼠标光标，并提供游戏内悬停开关时的颜色变化功能。 缺点是它将在正常的渲染循环中渲染。"
-    },
-    {
-      "Identifier": "Settings_ToggleFunctionalCursor",
-      "Text": "开启座舱光标"
-    },
-    {
-      "Identifier": "Settings_Configure",
-      "Text": "配置"
-    },
-    {
-      "Identifier": "Settings_ResetControls",
-      "Text": "恢复至默认状态"
-    },
-    {
-      "Identifier": "MissionControlLive_MCC",
-      "Text": "水星计划任务中心"
-    },
-    {
-      "Identifier": "MissionControlLive_MOCR",
-      "Text": "阿波罗计划任务中心"
-    },
-    {
-      "Identifier": "MissionControlLive_LFG",
-      "Text": "在DISCORD\r上加入公会 "
-    },
-    {
-      "Identifier": "GraphicsSettings_Title",
-      "Text": "图像设置"
-    },
-    {
-      "Identifier": "GraphicsSettings_ProbeQualityTitle",
-      "Text": "反射探头质量"
-    },
-    {
-      "Identifier": "GraphicsSettings_ProbeQualityDesc",
-      "Text": "反射探头用于渲染所有类型的反射。 从在轨道上时行星投射的反射光（一般探测器），到仪表、窗户和反射材料（关键探测器）中看到的内部驾驶舱反射。 它们对您的系统造成很大负担。\r\n如果您使用较慢的更新频率，建议关闭 WINDOW GLARE。"
-    },
-    {
-      "Identifier": "GraphicsSettings_ProbeQualityInfo",
-      "Text": "关闭：所有的反射探头将会关闭\n低：重要探头将会达到14帧，最大分辨率：256\n中：重要探头将会达到9帧，最大分辨率512\n高：重要探头将会达到1帧\n最高：所有探头将会达到1帧"
-    },
-    {
-      "Identifier": "GraphicsSettings_PostProcessingTitle",
-      "Text": "后处理"
-    },
-    {
-      "Identifier": "GraphicsSettings_PostProcessingDesc",
-      "Text": "多重后处理效果能够用来提升视觉经验。要求GPU和CPU循环，可以考虑关闭来提高帧率（如果你不喜欢的话）。效果包括色彩渐变，AO等。"
-    },
-    {
-      "Identifier": "GraphicsSettings_SSAOTitle",
-      "Text": "高级屏幕空间环境光遮挡"
-    },
-    {
-      "Identifier": "GraphicsSettings_SSAODesc",
-      "Text": "增强型屏幕空间环境光遮挡是一种在紧凑的几何点（例如角落、孔洞等）中渲染阴影和暗区的方法。如果您在其他地方需要额外的循环，请考虑将其关闭"
-    },
-    {
-      "Identifier": "GraphicsSettings_WindowGlareTitle",
-      "Text": "主窗口强光"
-    },
-    {
-      "Identifier": "GraphicsSettings_WindowGlareDesc",
-      "Text": "这将在主驾驶舱窗口呈现内部反射。驾驶舱越暗，您看到的反射就越少。 因此，如果您将执行需要看窗外的任务，建议您关灯。\r\n如果上面的反射探针设置设置为较低的设置之一（关闭除外），我建议将其关闭，因为反射会延迟更新"
-    },
-    {
-      "Identifier": "GraphicsSettings_RenderCrewModelTitle",
-      "Text": "乘员模型"
-    },
-    {
-      "Identifier": "GraphicsSettings_RenderCrewModelDesc",
-      "Text": "启用此功能将渲染 CSM 和 LM 内的乘员的 3D 模型。 水星和双子座计划模型以及适当的面部/头像生成器正在开发中。"
-    },
-    {
-      "Identifier": "GraphicsSettings_RenderLunarRocksTitle",
-      "Text": "开启月球岩石显示"
-    },
-    {
-      "Identifier": "GraphicsSettings_RenderLunarRocksDesc",
-      "Text": "月球岩石是下降的最后阶段的一部分，并呈现在月球表面。 这些对于某些系统来说是相当繁重的，所以如果速度很慢，请尝试取消选中此选项。"
-    },
-    {
-      "Identifier": "GraphicsSettings_LRVWheelParticlesTitle",
-      "Text": "开启月球车车轮颗粒"
-    },
-    {
-      "Identifier": "GraphicsSettings_LRVWheelParticlesDesc",
-      "Text": "当您驾驶 LRV 时，车轮会带走沙子。 这些是由粒子模拟的。 这可能会很费力，所以如果开车时速度很慢，请尝试取消选中此选项。"
-    },
-    {
-      "Identifier": "GraphicsSettings_CMInteriorTitle",
-      "Text": "指令舱内部"
-    },
-    {
-      "Identifier": "GraphicsSettings_CMInteriorDesc",
-      "Text": "命令模块内部升级将取代现有的低多边形内部。 面板将保持不变，但内部会更逼真，但渲染成本也很高。"
-    },
-    {
-      "Identifier": "GraphicsSettings_MoonTessellationTitle",
-      "Text": "月球镶嵌"
-    },
-    {
-      "Identifier": "GraphicsSettings_MoonTessellationDesc",
-      "Text": "在绕月轨道运行时，一种名为镶嵌的方法会生成月球细节。这是在 GPU上完成的，渲染起来可能非常复杂。三个参数可让您控制曲面细分：因子、最小距离和最大距离。因子定义了镶嵌多少。常见值为1、8、16、32等。最小和最大距离定义了要细分的窗口。比最小距离更靠近您的事物将被100%镶嵌。距离最大距离更远的东西将被 0% 镶嵌。 如果某物比最小值更远但比最大值更近，它将基于插值进行细分。"
-    },
-    {
-      "Identifier": "GraphicsSettings_MoonTessellation_Factor",
-      "Text": "因子："
-    },
-    {
-      "Identifier": "GraphicsSettings_MoonTessellation_MinDist",
-      "Text": "最小距离："
-    },
-    {
-      "Identifier": "GraphicsSettings_MoonTessellation_MaxDist",
-      "Text": "最大距离："
-    },
-    {
-      "Identifier": "GraphicsSettings_HighendLC39BTitle",
-      "Text": "阿波罗计划: 渲染高端发射综合体39A"
-    },
-    {
-      "Identifier": "GraphicsSettings_HighendLC39BDesc",
-      "Text": "这将为 Apollo Launch Complex 39A 渲染超高细节模型。"
-    },
-    {
-      "Identifier": "RealismSettings_Title",
-      "Text": "真实性 和 帮助设置"
-    },
-    {
-      "Identifier": "RealismSettings_SwitchHighlighterTitle",
-      "Text": "切换悬停高亮"
-    },
-    {
-      "Identifier": "RealismSettings_SwitchHighlighterDesc",
-      "Text": "启用此功能将在仪器周围绘制一个立方体或切换鼠标光标悬停。"
-    },
-    {
-      "Identifier": "RealismSettings_OffscreenSwitchIndicatorTitle",
-      "Text": "屏幕外切换指示器"
-    },
-    {
-      "Identifier": "RealismSettings_OffscreenSwitchIndicatorDesc",
-      "Text": "如果此开关位于播放器视图之外，启用此选项将在突出显示的开关的方向上绘制一个指示器."
-    },
-    {
-      "Identifier": "RealismSettings_AutoProceedChecklistTitle",
-      "Text": "自动执行检查清单"
-    },
-    {
-      "Identifier": "RealismSettings_AutoProceedChecklistDesc",
-      "Text": "如果您在清单中使用 RUN 功能，检查单将自动继续，直到您到达需要您注意的步骤。 如果禁用，则需要按 PRO 进入下一步."
-    },
-    {
-      "Identifier": "RealismSettings_SimplifiedDockingTitle",
-      "Text": "简化 燃烧和交会"
-    },
-    {
-      "Identifier": "RealismSettings_SimplifiedDockingDesc",
-      "Text": "当逻辑检测到累积误差或目标偏移时，启用此功能将使交会和轨道机动燃烧变得更简单，并进行一些自动引导校正。 我建议保留此功能，尤其是在导航计算机处于早期阶段的情况下。 游戏逻辑可以在关键位置覆盖它。"
-    },
-    {
-      "Identifier": "RealismSettings_ReduceApolloLaunchShakeTitle",
-      "Text": "减少阿波罗计划发射摄像头抖动"
-    },
-    {
-      "Identifier": "RealismSettings_ReduceApolloLaunchShakeDesc",
-      "Text": "启用此功能将减少阿波罗土星五号上升期间相机上的抖动量(SIC and SII)."
-    },
-    {
-      "Identifier": "RealismSettings_LunarLandingPoleTitle",
-      "Text": "渲染登月点标志"
-    },
-    {
-      "Identifier": "RealismSettings_LunarLandingPoleDesc",
-      "Text": "启用此功能将在过渡到月球着陆区时在所选着陆点呈现旗杆."
-    },
-    {
-      "Identifier": "RealismSettings_LunarLandingDirectionTitle",
-      "Text": "自动朝向登月点"
-    },
-    {
-      "Identifier": "RealismSettings_LunarLandingDirectionDesc",
-      "Text": "启用此功能将在过渡到登月区域时自动将登月舱定向为面向着陆点的方向."
-    },
-    {
-      "Identifier": "RealismSettings_MercuryRandomFailuresTitle",
-      "Text": "随机故障: 水星计划"
-    },
-    {
-      "Identifier": "RealismSettings_MercuryRandomFailuresDesc",
-      "Text": "这将在允许此操作的任务（自由游玩或自定义任务）中启用随机失败。 随机故障系统每2-5分钟（周期）掷一次骰子，随机故障有可能发生。 您可以在下面配置每个周期发生随机故障的可能性，以及您希望从列表中排除的故障。 请注意，您可以使用失败控制台命令在游戏中手动触发失败."
-    },
-    {
-      "Identifier": "RealismSettings_MercuryRandomFailuresPercentage",
-      "Text": "每次循环的故障发生几率 % ."
-    },
-    {
-      "Identifier": "RealismSettings_MercuryRandomFailuresToggleFailures",
-      "Text": "开关故障"
-    },
-    {
-      "Identifier": "RealismSettings_GeminiRandomFailuresTitle",
-      "Text": "随机故障: 双子星计划"
-    },
-    {
-      "Identifier": "RealismSettings_GeminiRandomFailuresDesc",
-      "Text": "这将在允许此操作的任务（自由游玩或自定义任务）中启用随机失败。 随机故障系统每2-5分钟（周期）掷一次骰子，随机故障有可能发生。 您可以在下面配置每个周期发生随机故障的可能性，以及您希望从列表中排除的故障。 请注意，您可以使用失败控制台命令在游戏中手动触发失败."
-    },
-    {
-      "Identifier": "RealismSettings_GeminiRandomFailuresPercentage",
-      "Text": "每次循环的故障发生几率 % ."
-    },
-    {
-      "Identifier": "RealismSettings_GeminiRandomFailuresToggleFailures",
-      "Text": "开关故障"
-    },
-    {
-      "Identifier": "RealismSettings_ApolloRandomFailuresTitle",
-      "Text": "随机故障: 阿波罗计划"
-    },
-    {
-      "Identifier": "RealismSettings_ApolloRandomFailuresDesc",
-      "Text": "这将在允许此操作的任务（自由游玩或自定义任务）中启用随机失败。 随机故障系统每2-5分钟（周期）掷一次骰子，随机故障有可能发生。 您可以在下面配置每个周期发生随机故障的可能性，以及您希望从列表中排除的故障。 请注意，您可以使用失败控制台命令在游戏中手动触发失败."
-    },
-    {
-      "Identifier": "RealismSettings_ApolloRandomFailuresPercentage",
-      "Text": "每次循环的故障发生几率 % "
-    },
-    {
-      "Identifier": "RealismSettings_ApolloRandomFailuresToggleFailures",
-      "Text": "开关故障"
-    },
-    {
-      "Identifier": "RealismSettings_GyroDriftTitle",
-      "Text": "陀螺漂移"
-    },
-    {
-      "Identifier": "RealismSettings_GyroDriftDesc",
-      "Text": "如果启用，陀螺仪会随着时间的推移累积错误并需要更正（登月舱不受影响，因为尚未为它开发 P52）"
-    },
-    {
-      "Identifier": "RealismSettings_CO2Title",
-      "Text": "二氧化碳罐更换"
-    },
-    {
-      "Identifier": "RealismSettings_CO2Desc",
-      "Text": "如果启用，您将需要按照程序手动更换二氧化碳罐。 指令舱和登月舱很快支持手动替换。"
-    },
-    {
-      "Identifier": "MainMenuButton_Launch",
-      "Text": "启动"
-    },
-    {
-      "Identifier": "Academy_Mercury_Lesson1",
-      "Text": "教程 1 - 发射前准备"
-    },
-    {
-      "Identifier": "Academy_Mercury_Lesson2",
-      "Text": "教程 2 - 发射和上升"
-    },
-    {
-      "Identifier": "Academy_Mercury_Lesson3",
-      "Text": "教程 3 - 检查清单和发射阿特拉斯"
-    },
-    {
-      "Identifier": "Academy_Mercury_Lesson4",
-      "Text": "教程 4 - 电力系统"
-    },
-    {
-      "Identifier": "Academy_Mercury_Lesson5",
-      "Text": "教程 5 - 高度控制"
-    },
-    {
-      "Identifier": "Academy_Mercury_Lesson6",
-      "Text": "教程 6 - 生命维持系统"
-    },
-    {
-      "Identifier": "Academy_Mercury_Lesson7",
-      "Text": "教程 7 - 任务序列器"
-    },
-    {
-      "Identifier": "Academy_Mercury_Exam",
-      "Text": "考试 - 完整任务"
-    },
-    {
-      "Identifier": "Academy_Mercury_VR",
-      "Text": "虚拟现实"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson1",
-      "Text": "教程 1 - 发射前准备"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson2",
-      "Text": "教程 2 - 上升"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson3",
-      "Text": "教程 3 - 电力系统"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson4",
-      "Text": "教程 4 - 导航系统"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson5",
-      "Text": "教程 5 - 船载计算机"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson6",
-      "Text": "教程 6 - 生命维持系统"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson7",
-      "Text": "教程 7 - 任务序列器"
-    },
-    {
-      "Identifier": "Academy_Gemini_Lesson8",
-      "Text": "教程 8 - 离轨 & 再入"
-    },
-    {
-      "Identifier": "Academy_Gemini_Exam",
-      "Text": "考试 - 完整任务"
-    },
-    {
+  {
+    "Identifier": "ContextMenu_MainMenu",
+    "Text": "主菜单"
+  },
+  {
+    "Identifier": "ContextMenu_Academy",
+    "Text": "入门教程"
+  },
+  {
+    "Identifier": "ContextMenu_MissionControl",
+    "Text": "任务控制中心（多人在线模式）"
+  },
+  {
+    "Identifier": "ContextMenu_Profile",
+    "Text": "宇航员档案"
+  },
+  {
+    "Identifier": "ContextMenu_LoadState",
+    "Text": "载入存档"
+  },
+  {
+    "Identifier": "ContextMenu_Settings",
+    "Text": "系统设置"
+  },
+  {
+    "Identifier": "ContextMenu_Missions",
+    "Text": "航天任务（单次）"
+  },
+  {
+    "Identifier": "ContextMenu_Campaigns",
+    "Text": "航天任务（连续）"
+  },
+  {
+    "Identifier": "ContextMenu_Mercury",
+    "Text": "水星计划"
+  },
+  {
+    "Identifier": "ContextMenu_Gemini",
+    "Text": "双子星计划"
+  },
+  {
+    "Identifier": "ContextMenu_Apollo",
+    "Text": "阿波罗计划"
+  },
+  {
+    "Identifier": "ContextMenu_Credits",
+    "Text": "制作组"
+  },
+  {
+    "Identifier": "ContextMenu_WorkshopMission",
+    "Text": "创意工坊任务"
+  },
+  {
+    "Identifier": "MainMenuItem_Academy",
+    "Text": "入门教程"
+  },
+  {
+    "Identifier": "MainMenuItem_Missions",
+    "Text": "航天任务（单次）"
+  },
+  {
+    "Identifier": "MainMenuItem_Campaigns",
+    "Text": "航天任务（连续）"
+  },
+  {
+    "Identifier": "MainMenuItem_LoadState",
+    "Text": "载入存档"
+  },
+  {
+    "Identifier": "MainMenuItem_MissionControl",
+    "Text": "任务控制中心（多人在线模式）"
+  },
+  {
+    "Identifier": "MainMenuItem_Challenges",
+    "Text": "挑战特定任务"
+  },
+  {
+    "Identifier": "MainMenuItem_Exhibitions",
+    "Text": "航天器展馆"
+  },
+  {
+    "Identifier": "MainMenuItem_Profile",
+    "Text": "宇航员档案"
+  },
+  {
+    "Identifier": "MainMenuItem_Settings",
+    "Text": "设置"
+  },
+  {
+    "Identifier": "MainMenuItem_Credits",
+    "Text": "制作组"
+  },
+  {
+    "Identifier": "MainMenuItem_Workshop",
+    "Text": "创意工坊"
+  },
+  {
+    "Identifier": "MainMenuItem_Contribute",
+    "Text": "志愿者贡献"
+  },
+  {
+    "Identifier": "MainMenuItem_DevJournal",
+    "Text": "开发日志"
+  },
+  {
+    "Identifier": "MainMenuItem_UpdateNotes",
+    "Text": "升级日志"
+  },
+  {
+    "Identifier": "MainMenuItem_Exit",
+    "Text": "退出"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonManuals",
+    "Text": "手册（网页版）\n"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonBasicTheory",
+    "Text": "基础理论"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonMercuryTutorials",
+    "Text": "水星计划教程"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonGeminiTutorials",
+    "Text": "双子星计划教程"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonApolloTutorials",
+    "Text": "阿波罗计划教程"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonLunarModuleTutorials",
+    "Text": "登月舱任务教程"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonSpaceShuttleTutorials",
+    "Text": "航天飞机课程"
+  },
+  {
+    "Identifier": "AcademyMenu_ButtonDiscord",
+    "Text": "加入我们的DISCORD"
+  },
+  {
+    "Identifier": "MissionsMenu_ButtonMercury",
+    "Text": "水星计划"
+  },
+  {
+    "Identifier": "MissionsMenu_ButtonGemini",
+    "Text": "双子座计划"
+  },
+  {
+    "Identifier": "MissionsMenu_ButtonApollo",
+    "Text": "阿波罗计划"
+  },
+  {
+    "Identifier": "MissionsMenu_FreePlay",
+    "Text": "自由游玩"
+  },
+  {
+    "Identifier": "MissionsMenu_Scenarios",
+    "Text": "特定剧本"
+  },
+  {
+    "Identifier": "MissionsMenu_Historic",
+    "Text": "历史任务"
+  },
+  {
+    "Identifier": "MissionsMenu_MissionControlLive",
+    "Text": "联机任务控制中心"
+  },
+  {
+    "Identifier": "MissionsMenu_Custom",
+    "Text": "自定义任务"
+  },
+  {
+    "Identifier": "MissionsMenu_Create",
+    "Text": "创建新任务"
+  },
+  {
+    "Identifier": "ProgramInfo_Mercury",
+    "Text": "水星计划是美国的第一个太空计划，旨在安全的将宇航员送入轨道并返回地球。\n"
+  },
+  {
+    "Identifier": "ProgramInfo_Gemini",
+    "Text": "双子星计划是美国的第二个航天项目，并为登月创造条件。"
+  },
+  {
+    "Identifier": "ProgramInfo_Apollo",
+    "Text": "阿波罗计划是最终将人类送上月球的太空计划。"
+  },
+  {
+    "Identifier": "ProgramInfo_MCC",
+    "Text": "水星计划联机任务控制中心是多人参与的任务控制模组。"
+  },
+  {
+    "Identifier": "ProgramInfo_MOCR",
+    "Text": "联机任务控制中心是支持多人参与阿波罗任务的模式。\n"
+  },
+  {
+    "Identifier": "Profile_PlayerName",
+    "Text": "宇航员名称"
+  },
+  {
+    "Identifier": "Profile_CapsuleName",
+    "Text": "太空舱名称"
+  },
+  {
+    "Identifier": "Profile_CharacterEditor",
+    "Text": "角色编辑器"
+  },
+  {
+    "Identifier": "Profile_FlightTime",
+    "Text": "飞行时间"
+  },
+  {
+    "Identifier": "Profile_Online",
+    "Text": "多人游戏得分"
+  },
+  {
+    "Identifier": "Profile_SkillMercuryAstonaut",
+    "Text": "水星计划 航天员"
+  },
+  {
+    "Identifier": "Profile_SkillCSMAstonaut",
+    "Text": "指令舱 航天员"
+  },
+  {
+    "Identifier": "Profile_SkillLMAstonaut",
+    "Text": "登月舱 航天员"
+  },
+  {
+    "Identifier": "Profile_SkillMercuryController",
+    "Text": "水星计划 地面指挥员"
+  },
+  {
+    "Identifier": "Profile_SkillApolloController",
+    "Text": "阿波罗计划 地面指挥员"
+  },
+  {
+    "Identifier": "GeneralBackButton",
+    "Text": "返回"
+  },
+  {
+    "Identifier": "Settings_Effects",
+    "Text": "特效"
+  },
+  {
+    "Identifier": "Settings_Language",
+    "Text": "语言"
+  },
+  {
+    "Identifier": "Settings_RealismSettings",
+    "Text": "真实性设置"
+  },
+  {
+    "Identifier": "Settings_Checklists",
+    "Text": "检查清单"
+  },
+  {
+    "Identifier": "Settings_ChecklistsDesc",
+    "Text": "警告: 此操作将恢复检查清单至默认状态。如果你对默认检查单做过调整，请提前进行备份。\n你的自建检查单将会受到影响."
+  },
+  {
+    "Identifier": "Settings_ResetDefaultChecklists",
+    "Text": "重置默认清单"
+  },
+  {
+    "Identifier": "Settings_ToggleAutoChecklistReset",
+    "Text": "自动检查默认清单变更"
+  },
+  {
+    "Identifier": "Settings_CameraPoints",
+    "Text": "视角点位"
+  },
+  {
+    "Identifier": "Settings_CameraPointsDesc",
+    "Text": "座舱视角点位/快捷切换点位保存在 (AppData 下的 Reentry 持久化数据路径)/Cameras 目录中。如有需要，你可以修改该文件来调整各个视角点位。随游戏更新同步此文件非常重要，因为新版本可能会新增视角点位或因功能更新而调整现有点位。\n\n警告：此操作会将所有默认视角快捷点位重置为出厂设置。若你曾做过修改，请先做好备份，并在更新后手动合并回新文件中。"
+  },
+  {
+    "Identifier": "Settings_ResetDefaultCameraPoints",
+    "Text": "重置视角点位"
+  },
+  {
+    "Identifier": "Settings_ToggleAutoCameraReset",
+    "Text": "自动检查默认视角点位变更。"
+  },
+  {
+    "Identifier": "Settings_PanelStates",
+    "Text": "仪表面板设置"
+  },
+  {
+    "Identifier": "Settings_PanelStatesDesc",
+    "Text": "警告：所有默认面板设置将恢复初始设定。如果默认面板设定有所更改，请提前进行备份。玩家自建面板设置将不受影响。"
+  },
+  {
+    "Identifier": "Settings_PanelStatesReset",
+    "Text": "重置默认仪表面板设置"
+  },
+  {
+    "Identifier": "Settings_InputControls",
+    "Text": "输入控制器（键盘，鼠标，摇杆）"
+  },
+  {
+    "Identifier": "Settings_EarthTextures",
+    "Text": "地表纹理"
+  },
+  {
+    "Identifier": "Settings_MoonTextures",
+    "Text": "月球纹理"
+  },
+  {
+    "Identifier": "Settings_AnalyticsCollection",
+    "Text": "数据分析"
+  },
+  {
+    "Identifier": "Settings_Audio",
+    "Text": "音频"
+  },
+  {
+    "Identifier": "Settings_AudioMusic",
+    "Text": "音乐"
+  },
+  {
+    "Identifier": "Settings_AudioSFX",
+    "Text": "音效"
+  },
+  {
+    "Identifier": "Settings_AudioCabinNoise",
+    "Text": "舱内噪音"
+  },
+  {
+    "Identifier": "Settings_ToggleEnableSFXDSKYRelayClicking",
+    "Text": "DSKY 连续点击"
+  },
+  {
+    "Identifier": "Settings_TrackIR",
+    "Text": "头瞄"
+  },
+  {
+    "Identifier": "Settings_Autosave",
+    "Text": "自动保存"
+  },
+  {
+    "Identifier": "Settings_AutosaveDesc",
+    "Text": "在轨道交汇，登月SOI和PDI阶段进行自动保存"
+  },
+  {
+    "Identifier": "Settings_ToggleAutosave",
+    "Text": "启用自动保存"
+  },
+  {
+    "Identifier": "Settings_ToggleTrackIR",
+    "Text": "使用 NaturalPoint 头瞄"
+  },
+  {
+    "Identifier": "Settings_VirtualReality",
+    "Text": "虚拟现实（试验性）"
+  },
+  {
+    "Identifier": "Settings_VirtualRealityDesc",
+    "Text": ""
+  },
+  {
+    "Identifier": "Settings_VirtualRealityGaze",
+    "Text": "VR 鼠标指针是我正在开发的全新功能。启用后会禁用 VR 运动控制器，改为结合视线方向与鼠标指针来操作座舱面板与界面。目前界面检测效果尚不理想，这也是我当前重点改进的方向。"
+  },
+  {
+    "Identifier": "Settings_ToggleEnableVirtualReality",
+    "Text": "开启 VR"
+  },
+  {
+    "Identifier": "Settings_ToggleEnableVRBurnHaptics",
+    "Text": "开启VR控制器震动（点火燃烧时）"
+  },
+  {
+    "Identifier": "Settings_ToggleEnableVRGazeCursor",
+    "Text": "使用凝视光标而非运动控制器（早期开发测试）\n"
+  },
+  {
+    "Identifier": "Settings_ToggleEnableVRSubtitles",
+    "Text": "开启任务对话字幕"
+  },
+  {
+    "Identifier": "Settings_Data",
+    "Text": "数据"
+  },
+  {
+    "Identifier": "Settings_DataDesc",
+    "Text": "警告：将会清除所有用户数据，例如设置、进度、在空时间等，并无法恢复。"
+  },
+  {
+    "Identifier": "Settings_ClearData",
+    "Text": "清除所有玩家数据"
+  },
+  {
+    "Identifier": "Settings_OutputLive",
+    "Text": "计算机实时输出反馈"
+  },
+  {
+    "Identifier": "Settings_OutputLiveDesc",
+    "Text": "将实时输出OBC，AGC和LGC面板数据至输出文件夹的指定文件（位于Reentry的AppData文件夹内）。能够在外部显示器上显示数据（例如loT）"
+  },
+  {
+    "Identifier": "Settings_ToggleOutputLive",
+    "Text": "开启实况反馈"
+  },
+  {
+    "Identifier": "Settings_FunctionalCursor",
+    "Text": "座舱光标"
+  },
+  {
+    "Identifier": "Settings_Toggle3DClouds",
+    "Text": "启用试验性的3D云层"
+  },
+  {
+    "Identifier": "Settings_FunctionalCursorDesc",
+    "Text": "座舱光标将取代鼠标光标，并提供游戏内悬停开关时的颜色变化功能。 缺点是它将在正常的渲染循环中渲染。"
+  },
+  {
+    "Identifier": "Settings_ToggleFunctionalCursor",
+    "Text": "开启座舱光标"
+  },
+  {
+    "Identifier": "Settings_Configure",
+    "Text": "配置"
+  },
+  {
+    "Identifier": "Settings_ResetControls",
+    "Text": "恢复至默认状态"
+  },
+  {
+    "Identifier": "MissionControlLive_MCC",
+    "Text": "水星计划任务中心"
+  },
+  {
+    "Identifier": "MissionControlLive_MOCR",
+    "Text": "阿波罗计划任务中心"
+  },
+  {
+    "Identifier": "MissionControlLive_LFG",
+    "Text": "在DISCORD\r上加入公会 "
+  },
+  {
+    "Identifier": "GraphicsSettings_Title",
+    "Text": "图像设置"
+  },
+  {
+    "Identifier": "GraphicsSettings_ProbeQualityTitle",
+    "Text": "反射探头质量"
+  },
+  {
+    "Identifier": "GraphicsSettings_ProbeQualityDesc",
+    "Text": "反射探头用于渲染所有类型的反射。 从在轨道上时行星投射的反射光（一般探测器），到仪表、窗户和反射材料（关键探测器）中看到的内部驾驶舱反射。 它们对您的系统造成很大负担。\r\n如果您使用较慢的更新频率，建议关闭 WINDOW GLARE。"
+  },
+  {
+    "Identifier": "GraphicsSettings_ProbeQualityInfo",
+    "Text": "关闭：所有的反射探头将会关闭\n低：重要探头将会达到14帧，最大分辨率：256\n中：重要探头将会达到9帧，最大分辨率512\n高：重要探头将会达到1帧\n最高：所有探头将会达到1帧"
+  },
+  {
+    "Identifier": "GraphicsSettings_PostProcessingTitle",
+    "Text": "后处理"
+  },
+  {
+    "Identifier": "GraphicsSettings_PostProcessingDesc",
+    "Text": "多重后处理效果能够用来提升视觉经验。要求GPU和CPU循环，可以考虑关闭来提高帧率（如果你不喜欢的话）。效果包括色彩渐变，AO等。"
+  },
+  {
+    "Identifier": "GraphicsSettings_SSAOTitle",
+    "Text": "高级屏幕空间环境光遮挡"
+  },
+  {
+    "Identifier": "GraphicsSettings_SSAODesc",
+    "Text": "增强型屏幕空间环境光遮挡是一种在紧凑的几何点（例如角落、孔洞等）中渲染阴影和暗区的方法。如果您在其他地方需要额外的循环，请考虑将其关闭"
+  },
+  {
+    "Identifier": "GraphicsSettings_WindowGlareTitle",
+    "Text": "主窗口强光"
+  },
+  {
+    "Identifier": "GraphicsSettings_WindowGlareDesc",
+    "Text": "这将在主驾驶舱窗口呈现内部反射。驾驶舱越暗，您看到的反射就越少。 因此，如果您将执行需要看窗外的任务，建议您关灯。\r\n如果上面的反射探针设置设置为较低的设置之一（关闭除外），我建议将其关闭，因为反射会延迟更新"
+  },
+  {
+    "Identifier": "GraphicsSettings_RenderCrewModelTitle",
+    "Text": "乘员模型"
+  },
+  {
+    "Identifier": "GraphicsSettings_RenderCrewModelDesc",
+    "Text": "启用此功能将渲染 CSM 和 LM 内的乘员的 3D 模型。 水星和双子座计划模型以及适当的面部/头像生成器正在开发中。"
+  },
+  {
+    "Identifier": "GraphicsSettings_RenderLunarRocksTitle",
+    "Text": "开启月球岩石显示"
+  },
+  {
+    "Identifier": "GraphicsSettings_RenderLunarRocksDesc",
+    "Text": "月球岩石是下降的最后阶段的一部分，并呈现在月球表面。 这些对于某些系统来说是相当繁重的，所以如果速度很慢，请尝试取消选中此选项。"
+  },
+  {
+    "Identifier": "GraphicsSettings_LRVWheelParticlesTitle",
+    "Text": "开启月球车车轮颗粒"
+  },
+  {
+    "Identifier": "GraphicsSettings_LRVWheelParticlesDesc",
+    "Text": "当您驾驶 LRV 时，车轮会带走沙子。 这些是由粒子模拟的。 这可能会很费力，所以如果开车时速度很慢，请尝试取消选中此选项。"
+  },
+  {
+    "Identifier": "GraphicsSettings_CMInteriorTitle",
+    "Text": "指令舱内部"
+  },
+  {
+    "Identifier": "GraphicsSettings_CMInteriorDesc",
+    "Text": "命令模块内部升级将取代现有的低多边形内部。 面板将保持不变，但内部会更逼真，但渲染成本也很高。"
+  },
+  {
+    "Identifier": "GraphicsSettings_MoonTessellationTitle",
+    "Text": "月球镶嵌"
+  },
+  {
+    "Identifier": "GraphicsSettings_MoonTessellationDesc",
+    "Text": "在绕月轨道运行时，一种名为镶嵌的方法会生成月球细节。这是在 GPU上完成的，渲染起来可能非常复杂。三个参数可让您控制曲面细分：因子、最小距离和最大距离。因子定义了镶嵌多少。常见值为1、8、16、32等。最小和最大距离定义了要细分的窗口。比最小距离更靠近您的事物将被100%镶嵌。距离最大距离更远的东西将被 0% 镶嵌。 如果某物比最小值更远但比最大值更近，它将基于插值进行细分。"
+  },
+  {
+    "Identifier": "GraphicsSettings_MoonTessellation_Factor",
+    "Text": "因子："
+  },
+  {
+    "Identifier": "GraphicsSettings_MoonTessellation_MinDist",
+    "Text": "最小距离："
+  },
+  {
+    "Identifier": "GraphicsSettings_MoonTessellation_MaxDist",
+    "Text": "最大距离："
+  },
+  {
+    "Identifier": "GraphicsSettings_HighendLC39BTitle",
+    "Text": "阿波罗计划: 渲染高端发射综合体39A"
+  },
+  {
+    "Identifier": "GraphicsSettings_HighendLC39BDesc",
+    "Text": "这将为 Apollo Launch Complex 39A 渲染超高细节模型。"
+  },
+  {
+    "Identifier": "RealismSettings_Title",
+    "Text": "真实性 和 帮助设置"
+  },
+  {
+    "Identifier": "RealismSettings_SwitchHighlighterTitle",
+    "Text": "切换悬停高亮"
+  },
+  {
+    "Identifier": "RealismSettings_SwitchHighlighterDesc",
+    "Text": "启用此功能将在仪器周围绘制一个立方体或切换鼠标光标悬停。"
+  },
+  {
+    "Identifier": "RealismSettings_OffscreenSwitchIndicatorTitle",
+    "Text": "屏幕外切换指示器"
+  },
+  {
+    "Identifier": "RealismSettings_OffscreenSwitchIndicatorDesc",
+    "Text": "如果此开关位于播放器视图之外，启用此选项将在突出显示的开关的方向上绘制一个指示器."
+  },
+  {
+    "Identifier": "RealismSettings_AutoProceedChecklistTitle",
+    "Text": "自动执行检查清单"
+  },
+  {
+    "Identifier": "RealismSettings_AutoProceedChecklistDesc",
+    "Text": "如果您在清单中使用 RUN 功能，检查单将自动继续，直到您到达需要您注意的步骤。 如果禁用，则需要按 PRO 进入下一步."
+  },
+  {
+    "Identifier": "RealismSettings_SimplifiedDockingTitle",
+    "Text": "简化 燃烧和交会"
+  },
+  {
+    "Identifier": "RealismSettings_SimplifiedDockingDesc",
+    "Text": "当逻辑检测到累积误差或目标偏移时，启用此功能将使交会和轨道机动燃烧变得更简单，并进行一些自动引导校正。 我建议保留此功能，尤其是在导航计算机处于早期阶段的情况下。 游戏逻辑可以在关键位置覆盖它。"
+  },
+  {
+    "Identifier": "RealismSettings_ReduceApolloLaunchShakeTitle",
+    "Text": "减少阿波罗计划发射摄像头抖动"
+  },
+  {
+    "Identifier": "RealismSettings_ReduceApolloLaunchShakeDesc",
+    "Text": "启用此功能将减少阿波罗土星五号上升期间相机上的抖动量(SIC and SII)."
+  },
+  {
+    "Identifier": "RealismSettings_LunarLandingPoleTitle",
+    "Text": "渲染登月点标志"
+  },
+  {
+    "Identifier": "RealismSettings_LunarLandingPoleDesc",
+    "Text": "启用此功能将在过渡到月球着陆区时在所选着陆点呈现旗杆."
+  },
+  {
+    "Identifier": "RealismSettings_LunarLandingDirectionTitle",
+    "Text": "自动朝向登月点"
+  },
+  {
+    "Identifier": "RealismSettings_LunarLandingDirectionDesc",
+    "Text": "启用此功能将在过渡到登月区域时自动将登月舱定向为面向着陆点的方向."
+  },
+  {
+    "Identifier": "RealismSettings_MercuryRandomFailuresTitle",
+    "Text": "随机故障: 水星计划"
+  },
+  {
+    "Identifier": "RealismSettings_MercuryRandomFailuresDesc",
+    "Text": "这将在允许此操作的任务（自由游玩或自定义任务）中启用随机失败。 随机故障系统每2-5分钟（周期）掷一次骰子，随机故障有可能发生。 您可以在下面配置每个周期发生随机故障的可能性，以及您希望从列表中排除的故障。 请注意，您可以使用失败控制台命令在游戏中手动触发失败."
+  },
+  {
+    "Identifier": "RealismSettings_MercuryRandomFailuresPercentage",
+    "Text": "每次循环的故障发生几率 % ."
+  },
+  {
+    "Identifier": "RealismSettings_MercuryRandomFailuresToggleFailures",
+    "Text": "开关故障"
+  },
+  {
+    "Identifier": "RealismSettings_GeminiRandomFailuresTitle",
+    "Text": "随机故障: 双子星计划"
+  },
+  {
+    "Identifier": "RealismSettings_GeminiRandomFailuresDesc",
+    "Text": "这将在允许此操作的任务（自由游玩或自定义任务）中启用随机失败。 随机故障系统每2-5分钟（周期）掷一次骰子，随机故障有可能发生。 您可以在下面配置每个周期发生随机故障的可能性，以及您希望从列表中排除的故障。 请注意，您可以使用失败控制台命令在游戏中手动触发失败."
+  },
+  {
+    "Identifier": "RealismSettings_GeminiRandomFailuresPercentage",
+    "Text": "每次循环的故障发生几率 % ."
+  },
+  {
+    "Identifier": "RealismSettings_GeminiRandomFailuresToggleFailures",
+    "Text": "开关故障"
+  },
+  {
+    "Identifier": "RealismSettings_ApolloRandomFailuresTitle",
+    "Text": "随机故障: 阿波罗计划"
+  },
+  {
+    "Identifier": "RealismSettings_ApolloRandomFailuresDesc",
+    "Text": "这将在允许此操作的任务（自由游玩或自定义任务）中启用随机失败。 随机故障系统每2-5分钟（周期）掷一次骰子，随机故障有可能发生。 您可以在下面配置每个周期发生随机故障的可能性，以及您希望从列表中排除的故障。 请注意，您可以使用失败控制台命令在游戏中手动触发失败."
+  },
+  {
+    "Identifier": "RealismSettings_ApolloRandomFailuresPercentage",
+    "Text": "每次循环的故障发生几率 % "
+  },
+  {
+    "Identifier": "RealismSettings_ApolloRandomFailuresToggleFailures",
+    "Text": "开关故障"
+  },
+  {
+    "Identifier": "RealismSettings_GyroDriftTitle",
+    "Text": "陀螺漂移"
+  },
+  {
+    "Identifier": "RealismSettings_GyroDriftDesc",
+    "Text": "如果启用，陀螺仪会随着时间的推移累积错误并需要更正（登月舱不受影响，因为尚未为它开发 P52）"
+  },
+  {
+    "Identifier": "RealismSettings_CO2Title",
+    "Text": "二氧化碳罐更换"
+  },
+  {
+    "Identifier": "RealismSettings_CO2Desc",
+    "Text": "如果启用，您将需要按照程序手动更换二氧化碳罐。 指令舱和登月舱很快支持手动替换。"
+  },
+  {
+    "Identifier": "RealismSettings_RequireOceanLanding",
+    "Text": "要求海上溅落"
+  },
+  {
+    "Identifier": "RealismSettings_RequireOceanLandingDesc",
+    "Text": "启用此设置后，任务必须降落并溅落在海洋中（而非陆地上）才能视为完成。"
+  },
+  {
+    "Identifier": "MainMenuButton_Launch",
+    "Text": "启动"
+  },
+  {
+    "Identifier": "Academy_Mercury_Lesson1",
+    "Text": "教程 1 - 发射前准备"
+  },
+  {
+    "Identifier": "Academy_Mercury_Lesson2",
+    "Text": "教程 2 - 发射和上升"
+  },
+  {
+    "Identifier": "Academy_Mercury_Lesson3",
+    "Text": "教程 3 - 检查清单和发射阿特拉斯"
+  },
+  {
+    "Identifier": "Academy_Mercury_Lesson4",
+    "Text": "教程 4 - 电力系统"
+  },
+  {
+    "Identifier": "Academy_Mercury_Lesson5",
+    "Text": "教程 5 - 高度控制"
+  },
+  {
+    "Identifier": "Academy_Mercury_Lesson6",
+    "Text": "教程 6 - 生命维持系统"
+  },
+  {
+    "Identifier": "Academy_Mercury_Lesson7",
+    "Text": "教程 7 - 任务序列器"
+  },
+  {
+    "Identifier": "Academy_Mercury_Exam",
+    "Text": "考试 - 完整任务"
+  },
+  {
+    "Identifier": "Academy_Mercury_VR",
+    "Text": "虚拟现实"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson1",
+    "Text": "教程 1 - 发射前准备"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson2",
+    "Text": "教程 2 - 上升"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson3",
+    "Text": "教程 3 - 电力系统"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson4",
+    "Text": "教程 4 - 导航系统"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson5",
+    "Text": "教程 5 - 船载计算机"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson6",
+    "Text": "教程 6 - 生命维持系统"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson7",
+    "Text": "教程 7 - 任务序列器"
+  },
+  {
+    "Identifier": "Academy_Gemini_Lesson8",
+    "Text": "教程 8 - 离轨 & 再入"
+  },
+  {
+    "Identifier": "Academy_Gemini_Exam",
+    "Text": "考试 - 完整任务"
+  },
+  {
     "Identifier": "Academy_Gemini_Lesson10",
     "Text": "教程 10 - 机动和燃烧"
-    },
-    {
-      "Identifier": "Academy_CSM_TheBasics",
-      "Text": "基础"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson1",
-      "Text": "教程 1 - 发射前准备"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson2",
-      "Text": "教程 2 - 发射升空"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson3",
-      "Text": "教程 3 - 电力系统"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson4",
-      "Text": "教程 4 - RCS姿态控制系统"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson5",
-      "Text": "教程 5 - 船载计算机"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson6",
-      "Text": "教程 6 - 推进部分"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson7",
-      "Text": "教程 7 - AGC 和自动机动"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson8",
-      "Text": "教程 8 - 助推器燃烧计划"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson9",
-      "Text": "教程 9 - 再入大气层"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson10",
-      "Text": "教程 10 - 变轨和对接"
-    },
-    {
-      "Identifier": "Academy_CSM_Exam",
-      "Text": "考试: 完整指令-服务舱任务"
-    },
-    {
-      "Identifier": "Academy_CSM_AdvancedTopics",
-      "Text": "进阶教程"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson11",
-      "Text": "教程 11 - 月球转移轨道"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson12",
-      "Text": "教程 12 - 光学系统"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson13",
-      "Text": "教程 13 - 地球转移轨道"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson14",
-      "Text": "教程 14 - 环境控制系统: 氧气"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson15",
-      "Text": "教程 15 - 环境控制系统: PSC"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson16",
-      "Text": "教程 16 - 环境控制系统: 水"
-    },
-    {
-      "Identifier": "Academy_CSM_Lesson17",
-      "Text": "教程 17 - 环境控制系统: 乙二醇"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson1",
-      "Text": "教程 1 - 进入登月舱"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson2",
-      "Text": "教程 2 - 启动登月舱"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson3",
-      "Text": "教程 3 - 电力系统"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson4",
-      "Text": "教程 4 - 反应控制"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson5",
-      "Text": "教程 5 - 辅助计算机"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson6",
-      "Text": "教程 6 - 飞行模式"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson7",
-      "Text": "教程 7 - 下降引擎"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson8",
-      "Text": "教程 8 - 雷达"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson9",
-      "Text": "教程 9 - 脱离指令舱"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson10",
-      "Text": "教程 10 - 下降"
-    },
-    {
-      "Identifier": "Academy_LM_Exam",
-      "Text": "考试: 月面着陆"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson11",
-      "Text": "教程 11 - 环境控制系统"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson12",
-      "Text": "教程 12 - 上升和对接"
-    },
-    {
-      "Identifier": "Academy_LM_Lesson13",
-      "Text": "教程 13 - 月面停留与舱外活动"
-    },
-    {
-      "Identifier": "ChallengeAccepted",
-      "Text": "已接受挑战"
-    },
-    {
-      "Identifier": "MissionsMenu_Mercury_FreePlay_Redstone",
-      "Text": "水星计划-红石"
-    },
-    {
-      "Identifier": "MissionsMenu_Mercury_FreePlay_Atlas",
-      "Text": "水星计划-大力神"
-    },
-    {
-      "Identifier": "MissionsMenu_Mercury_FreePlay_Redstone_CnD",
-      "Text": "水星计划-红石 - 发射前倒计时90秒 (C & D)"
-    },
-    {
-      "Identifier": "MissionsMenu_Mercury_FreePlay_Atlas_CnD",
-      "Text": "水星计划-大力神 - 发射前倒计时90秒(C & D)"
-    },
-    {
-      "Identifier": "MissionsMenu_Mercury_Historic_MR3",
-      "Text": "水星计划-红石 3"
-    },
-    {
-      "Identifier": "MissionsMenu_Mercury_Historic_MR4",
-      "Text": "水星计划-红石 4"
-    },
-    {
-      "Identifier": "MissionsMenu_Mercury_Historic_MA6",
-      "Text": "水星计划-大力神 6"
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_FreePlay_IngressPad",
-      "Text": "双子星计划 泰坦 - 飞行前倒计时10秒 (T-10)"
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_FreePlay_Orbit",
-      "Text": "双子星计划 泰坦 (在轨飞行)"
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_FreePlay_CnD",
-      "Text": "双子星计划 泰坦 - C&D（发射前倒计时90秒） "
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_Scenario1",
-      "Text": "I - 双子星计划 会合"
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_Scenario2",
-      "Text": "II - AGENA 对接"
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_Scenario3",
-      "Text": "III - 会合燃烧训练"
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_Scenario4",
-      "Text": "IV - 对接训练"
-    },
-    {
-      "Identifier": "MissionsMenu_Gemini_HistoricGT3",
-      "Text": "GT-3: 救援任务"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_FreePlay_T2h",
-      "Text": "土星 V 号 - 冷舱 - 地面成员 (前4小时)"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_FreePlay_SLV_BackupCrewIngress",
-      "Text": "土星 V 号 - 后备成员进入 (前2小时)"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_FreePlay_SLV_PrimeCrewIngress",
-      "Text": "土星 V 号 - 主要成员进入 (前1小时)"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_FreePlay_T25m",
-      "Text": "土星 V 号 - 发射 (前25分钟)"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_FreePlay_EarthOrbit",
-      "Text": "指令-服务舱/SIVB 位于地球轨道"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_FreePlay_LMOrbit",
-      "Text": "登月舱 (C&D) 位于地球轨道"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_Scenario1",
-      "Text": "I - 月球转移轨道"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_Scenario2",
-      "Text": "II - 月球轨道交会"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_Scenario3",
-      "Text": "III - 地球轨道交会"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_Scenario4",
-      "Text": "IV - 登月舱脱离"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_Scenario5",
-      "Text": "V - 动力下降和登月"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_Scenario6",
-      "Text": "VI - 月面停留和上升"
-    },
-    {
-      "Identifier": "MissionsMenu_Apollo_Scenario7",
-      "Text": "VII - 回家"
-    },
-    {
+  },
+  {
+    "Identifier": "Academy_CSM_TheBasics",
+    "Text": "基础"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson1",
+    "Text": "教程 1 - 发射前准备"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson2",
+    "Text": "教程 2 - 发射升空"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson3",
+    "Text": "教程 3 - 电力系统"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson4",
+    "Text": "教程 4 - RCS姿态控制系统"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson5",
+    "Text": "教程 5 - 船载计算机"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson6",
+    "Text": "教程 6 - 推进部分"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson7",
+    "Text": "教程 7 - AGC 和自动机动"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson8",
+    "Text": "教程 8 - 助推器燃烧计划"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson9",
+    "Text": "教程 9 - 再入大气层"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson10",
+    "Text": "教程 10 - 变轨和对接"
+  },
+  {
+    "Identifier": "Academy_CSM_Exam",
+    "Text": "考试: 完整指令-服务舱任务"
+  },
+  {
+    "Identifier": "Academy_CSM_AdvancedTopics",
+    "Text": "进阶教程"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson11",
+    "Text": "教程 11 - 月球转移轨道"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson12",
+    "Text": "教程 12 - 光学系统"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson13",
+    "Text": "教程 13 - 地球转移轨道"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson14",
+    "Text": "教程 14 - 环境控制系统: 氧气"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson15",
+    "Text": "教程 15 - 环境控制系统: PSC"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson16",
+    "Text": "教程 16 - 环境控制系统: 水"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson17",
+    "Text": "教程 17 - 环境控制系统: 乙二醇"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson1",
+    "Text": "教程 1 - 进入登月舱"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson2",
+    "Text": "教程 2 - 启动登月舱"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson3",
+    "Text": "教程 3 - 电力系统"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson4",
+    "Text": "教程 4 - 反应控制"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson5",
+    "Text": "教程 5 - 辅助计算机"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson6",
+    "Text": "教程 6 - 飞行模式"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson7",
+    "Text": "教程 7 - 下降引擎"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson8",
+    "Text": "教程 8 - 雷达"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson9",
+    "Text": "教程 9 - 脱离指令舱"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson10",
+    "Text": "教程 10 - 下降"
+  },
+  {
+    "Identifier": "Academy_LM_Exam",
+    "Text": "考试: 月面着陆"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson11",
+    "Text": "教程 11 - 环境控制系统"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson12",
+    "Text": "教程 12 - 上升和对接"
+  },
+  {
+    "Identifier": "Academy_LM_Lesson13",
+    "Text": "教程 13 - 月面停留与舱外活动"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson1",
+    "Text": "第 1 课 - 进舱准备"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson2",
+    "Text": "第 2 课 - 发射前检查"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson3",
+    "Text": "第 3 课 - 上升段"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson4",
+    "Text": "第 4 课 - OMS 2 点火"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson5",
+    "Text": "第 5 课 - 入轨后程序"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson6",
+    "Text": "第 6 课 - DPS 概览"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson7",
+    "Text": "第 7 课 - MEDS 与 DPS"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson8",
+    "Text": "第 8 课 - DPS 操作"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson9",
+    "Text": "第 9 课 - 电力系统"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson10",
+    "Text": "第 10 课 - RCS"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson11",
+    "Text": "第 11 课 - GNC"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson14",
+    "Text": "第 14 课 - 霍曼交会"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson15",
+    "Text": "第 15 课 - 兰伯特交会"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson16",
+    "Text": "第 16 课 - 对接"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson18",
+    "Text": "第 18 课 - 加拿大臂 (Canadarm)"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson19",
+    "Text": "第 19 课 - 有效载荷"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson20",
+    "Text": "第 20 课 - 离轨准备"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson21",
+    "Text": "第 21 课 - 离轨点火"
+  },
+  {
+    "Identifier": "Academy_Shuttle_Lesson22",
+    "Text": "第 22 课 - 再入至着陆"
+  },
+  {
+    "Identifier": "ChallengeAccepted",
+    "Text": "已接受挑战"
+  },
+  {
+    "Identifier": "MissionsMenu_Mercury_FreePlay_Redstone",
+    "Text": "水星计划-红石"
+  },
+  {
+    "Identifier": "MissionsMenu_Mercury_FreePlay_Atlas",
+    "Text": "水星计划-大力神"
+  },
+  {
+    "Identifier": "MissionsMenu_Mercury_FreePlay_Redstone_CnD",
+    "Text": "水星计划-红石 - 发射前倒计时90秒 (C & D)"
+  },
+  {
+    "Identifier": "MissionsMenu_Mercury_FreePlay_Atlas_CnD",
+    "Text": "水星计划-大力神 - 发射前倒计时90秒(C & D)"
+  },
+  {
+    "Identifier": "MissionsMenu_Mercury_Historic_MR3",
+    "Text": "水星计划-红石 3"
+  },
+  {
+    "Identifier": "MissionsMenu_Mercury_Historic_MR4",
+    "Text": "水星计划-红石 4"
+  },
+  {
+    "Identifier": "MissionsMenu_Mercury_Historic_MA6",
+    "Text": "水星计划-大力神 6"
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_FreePlay_IngressPad",
+    "Text": "双子星计划 泰坦 - 飞行前倒计时10秒 (T-10)"
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_FreePlay_Orbit",
+    "Text": "双子星计划 泰坦 (在轨飞行)"
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_FreePlay_CnD",
+    "Text": "双子星计划 泰坦 - C&D（发射前倒计时90秒） "
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_Scenario1",
+    "Text": "I - 双子星计划 会合"
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_Scenario2",
+    "Text": "II - AGENA 对接"
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_Scenario3",
+    "Text": "III - 会合燃烧训练"
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_Scenario4",
+    "Text": "IV - 对接训练"
+  },
+  {
+    "Identifier": "MissionsMenu_Gemini_HistoricGT3",
+    "Text": "GT-3: 救援任务"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_FreePlay_T2h",
+    "Text": "土星 V 号 - 冷舱 - 地面成员 (前4小时)"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_FreePlay_SLV_BackupCrewIngress",
+    "Text": "土星 V 号 - 后备成员进入 (前2小时)"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_FreePlay_SLV_PrimeCrewIngress",
+    "Text": "土星 V 号 - 主要成员进入 (前1小时)"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_FreePlay_T25m",
+    "Text": "土星 V 号 - 发射 (前25分钟)"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_FreePlay_EarthOrbit",
+    "Text": "指令-服务舱/SIVB 位于地球轨道"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_FreePlay_LMOrbit",
+    "Text": "登月舱 (C&D) 位于地球轨道"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_Scenario1",
+    "Text": "I - 月球转移轨道"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_Scenario2",
+    "Text": "II - 月球轨道交会"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_Scenario3",
+    "Text": "III - 地球轨道交会"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_Scenario4",
+    "Text": "IV - 登月舱脱离"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_Scenario5",
+    "Text": "V - 动力下降和登月"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_Scenario6",
+    "Text": "VI - 月面停留和上升"
+  },
+  {
+    "Identifier": "MissionsMenu_Apollo_Scenario7",
+    "Text": "VII - 回家"
+  },
+  {
     "Identifier": "MissionsMenu_Apollo_Scenario8",
     "Text": "VIII - 再入"
-    },
-    {
+  },
+  {
     "Identifier": "RealismSettings_HideChecklistHighlighter",
     "Text": "隐藏 打开高亮提示"
-    },
-    {
+  },
+  {
     "Identifier": "RealismSettings_HideChecklistHighlighterDesc",
     "Text": "选择此项目将会在检查单或者任务指挥时关闭高亮提示."
-    },
-    {
+  },
+  {
     "Identifier": "Settings_TTS",
     "Text": "朗读文本"
-    },
-    {
+  },
+  {
     "Identifier": "RealismSettings_DisableGLoad",
     "Text": "禁用 重力过载"
   },
   {
     "Identifier": "RealismSettings_DisableGLoadDesc",
     "Text": "开/关 再入和上升过程中由于重力过载对于飞船结构的损伤甚至任务失败."
+  },
+  {
+    "Identifier": "Academy_LM_FlightSchool",
+    "Text": "视频：航天飞行学院：登月舱 (YT)"
+  },
+  {
+    "Identifier": "Academy_CM_FlightSchool",
+    "Text": "视频：航天飞行学院：指令舱 (YT)"
+  },
+  {
+    "Identifier": "Academy_Gemini_FlightSchool",
+    "Text": "视频：航天飞行学院：双子座 (YT)"
+  },
+  {
+    "Identifier": "Academy_Mercury_FlightSchool",
+    "Text": "视频：航天飞行学院：水星 (YT)"
+  },
+  {
+    "Identifier": "Academy_Theory_FlightSchool",
+    "Text": "航天飞行学院（视频，YT）"
+  },
+  {
+    "Identifier": "Academy_Videos",
+    "Text": "视频教程"
+  },
+  {
+    "Identifier": "Academy_Lessons",
+    "Text": "互动课程"
+  },
+  {
+    "Identifier": "RealismSettings_EnableOrbitalDecay",
+    "Text": "启用轨道衰减"
+  },
+  {
+    "Identifier": "RealismSettings_EnableOrbitalDecayDesc",
+    "Text": "启用轨道衰减（仅限测试，仅限水星计划），你的轨道将根据大气阻力大小逐渐衰减。"
+  },
+  {
+    "Identifier": "RealismSettings_StopTimescaleWhenMasterAlarm",
+    "Text": "主警报触发时停止时间加速"
+  },
+  {
+    "Identifier": "RealismSettings_StopTimescaleWhenMasterAlarmDesc",
+    "Text": "当主警报激活时，将自动停止时间加速（阿波罗计划）。"
+  },
+  {
+    "Identifier": "RealismSettings_EnableProgradeRotation",
+    "Text": "启用顺行自动旋转"
+  },
+  {
+    "Identifier": "RealismSettings_EnableProgradeRotationDesc",
+    "Text": "在轨飞行期间，自动将航天器沿顺行方向旋转以匹配轨道速率。"
+  },
+  {
+    "Identifier": "Settings_LanguageContribute",
+    "Text": "所有翻译均由社区贡献，目前大多为部分翻译。如果你想参与本地化翻译贡献，请查看主菜单中的“志愿者贡献”页面。"
+  },
+  {
+    "Identifier": "Settings_VirtualRealityMoved",
+    "Text": "注意：VR 功能已迁移——全新 VR 实现正在开发中！原有的初步 VR 支持已移至名为 Virtual Reality 的专用分支。我们将利用前期积累的经验开发一套全新的 VR 实现来替代旧版，旧版实现将被废弃。"
+  },
+  {
+    "Identifier": "Settings_AlphaFeatures",
+    "Text": "ALPHA 测试功能"
+  },
+  {
+    "Identifier": "Settings_AlphaFeaturesDesc",
+    "Text": "Alpha 功能是指目前正处于 Alpha/开发阶段的各项特性与游戏模式。你可以在此选择启用其中任意功能。这些功能均处于研发阶段，你可以在主菜单的“开发路线图 (ROADMAP)”板块中了解详情。\n如果你通过 Steam 测试版选项卡运行 ALPHA-FLOOR 分支的任意构建，所有这些功能都会自动启用。\n\n注意：更改此列表后需要重启游戏才能生效。"
+  },
+  {
+    "Identifier": "Settings_AlphaFeature_MCC",
+    "Text": "多人模式：水星任务控制中心"
+  },
+  {
+    "Identifier": "Settings_AlphaFeature_MOCR",
+    "Text": "多人模式：阿波罗任务控制中心"
+  },
+  {
+    "Identifier": "Settings_AlphaFeature_Challenges",
+    "Text": "挑战游戏模式"
+  },
+  {
+    "Identifier": "Settings_AlphaFeature_VR",
+    "Text": "虚拟现实 (VR)"
+  },
+  {
+    "Identifier": "Settings_AlphaFeature_Workshop",
+    "Text": "创意工坊"
+  },
+  {
+    "Identifier": "GeneralCloseButton",
+    "Text": "关闭"
+  },
+  {
+    "Identifier": "MainMenuItem_Roadmap",
+    "Text": "开发路线图"
+  },
+  {
+    "Identifier": "Settings_EnableQuindarNoise",
+    "Text": "播放昆达音（接收消息提示音）"
+  },
+  {
+    "Identifier": "MainMenuItem_Career",
+    "Text": "生涯模式"
+  },
+  {
+    "Identifier": "SwitchCraftButton",
+    "Text": "选择航天器"
+  },
+  {
+    "Identifier": "Profile_SkillMercuryFlightDirector",
+    "Text": "水星计划飞行主管"
+  },
+  {
+    "Identifier": "Profile_SkillMercuryCapCom",
+    "Text": "水星计划座舱通信员 (CAPCOM)"
+  },
+  {
+    "Identifier": "Profile_SkillApolloFlightDirector",
+    "Text": "阿波罗计划飞行主管"
+  },
+  {
+    "Identifier": "Profile_SkillApolloCapCom",
+    "Text": "阿波罗计划座舱通信员 (CAPCOM)"
+  },
+  {
+    "Identifier": "Profile_InsigniaPath",
+    "Text": "自定义徽章图像路径 (.png)"
+  },
+  {
+    "Identifier": "Rank_CandidateSpaced",
+    "Text": "候 选 宇 航 员"
+  },
+  {
+    "Identifier": "Rank_FlightGraduateSpaced",
+    "Text": "飞 行 学 院\n毕 业 生"
+  },
+  {
+    "Identifier": "Rank_EngineerSpaced",
+    "Text": "控 制\n工 程 师"
+  },
+  {
+    "Identifier": "Rank_MissionControllerSpaced",
+    "Text": "任 务\n控 制 员"
+  },
+  {
+    "Identifier": "Rank_CapComSpaced",
+    "Text": "座 舱\n通 信 员"
+  },
+  {
+    "Identifier": "Rank_FlightDirSpaced",
+    "Text": "飞 行\n主 管"
+  },
+  {
+    "Identifier": "Rank_CapComGraduateSpaced",
+    "Text": "座 舱 通 信 员\n毕 业 生"
+  },
+  {
+    "Identifier": "Settings_VirtualRealityInput",
+    "Text": "VR 按键绑定"
+  },
+  {
+    "Identifier": "AutoUpdateChecklist_Title",
+    "Text": "默认检查单有可用更新"
+  },
+  {
+    "Identifier": "AutoUpdateChecklist_Desc",
+    "Text": "默认检查单现已有可用更新并准备安装。执行安装将覆盖你对默认检查单所做的任何修改，请在继续前做好备份。\n\n如需安装这些更新，你可以在“设置”中点击“重置默认检查单”按钮，或直接点击下方的“安装”。\n\n注意：如果你修改过任何默认检查单，都会弹出此提示。建议在“设置”中取消勾选“自动检查检查单变更”以关闭此提示，并在需要时手动使用“重置默认检查单”功能。"
+  },
+  {
+    "Identifier": "AutoUpdateChecklist_Install",
+    "Text": "安装"
+  },
+  {
+    "Identifier": "GameTips_Tip1",
+    "Text": "你可以使用控制台命令 sp 或 setsunphase 来调整太阳相位/位置。"
+  },
+  {
+    "Identifier": "GameTips_Tip2",
+    "Text": "如果你有任何反馈，欢迎访问我们的官方 Discord 频道：discord.gg/reentrygame"
+  },
+  {
+    "Identifier": "GameTips_Tip3",
+    "Text": "请避免使用超过 500x 的时间加速，因为这会在内部系统计算中累积误差。"
+  },
+  {
+    "Identifier": "GameTips_Tip4",
+    "Text": "文本转语音 (TTS) 系统可以实时朗读任务消息和课程指令。你可以在设置中开关此功能。"
+  },
+  {
+    "Identifier": "GameTips_Tip5",
+    "Text": "我们欢迎每一位虚拟宇航员加入我们的官方 Discord 社区 (discord.gg/reentrygame)！"
+  },
+  {
+    "Identifier": "GameTips_Tip6",
+    "Text": "《Reentry》支持的每一款航天器都配有飞行手册。建议你提前熟悉这些手册，可在“入门教程”板块中找到它们。"
+  },
+  {
+    "Identifier": "GameTips_Tip7",
+    "Text": "我们经常招募新的试飞员 (TP)！试飞员平台位于官方 Reentry Discord 频道中 (discord.gg/reentrygame)。"
+  },
+  {
+    "Identifier": "GameTips_Tip8",
+    "Text": "你可以使用检查单编辑器创建自己的检查单或修改现有检查单，也可在游戏内控制台中使用 'checklist' 命令创建并载入检查单。"
+  },
+  {
+    "Identifier": "GameTips_Tip9",
+    "Text": "请避免使用超过 500x 的时间加速，因为这会在内部系统计算中累积误差。"
+  },
+  {
+    "Identifier": "GameTips_Tip10",
+    "Text": "文本转语音 (TTS) 系统可以实时朗读任务消息和课程指令。你可以在设置中开关此功能。"
+  },
+  {
+    "Identifier": "GameTips_Tip11",
+    "Text": "反射探针会占用大量计算性能。如果帧率较低（尤其是阿波罗任务），可以尝试降低该项设置或将其关闭。"
+  },
+  {
+    "Identifier": "GameTips_Tip12",
+    "Text": "OBC 与 DSKY 的游戏内键盘按键可以在输入设置中进行映射。"
+  },
+  {
+    "Identifier": "GameTips_Tip13",
+    "Text": "你可以为登月舱接触月面时切断 DPS 发动机绑定一个快捷键。"
+  },
+  {
+    "Identifier": "GameTips_Tip14",
+    "Text": "请避免使用超过 500x 的时间加速，因为这会在内部系统计算中累积误差。"
+  },
+  {
+    "Identifier": "GameTips_Tip15",
+    "Text": "文本转语音 (TTS) 系统可以实时朗读任务消息和课程指令。你可以在设置中开关此功能。"
+  },
+  {
+    "Identifier": "GameTips_Tip16",
+    "Text": "快速保存：你可以在按键映射设置中为快速保存分配键盘或摇杆按键。"
+  },
+  {
+    "Identifier": "LoadingScreen_Program",
+    "Text": "航天计划"
+  },
+  {
+    "Identifier": "LoadingScreen_LV",
+    "Text": "运载火箭"
+  },
+  {
+    "Identifier": "LoadingScreen_LoadsInto",
+    "Text": "初始状态"
+  },
+  {
+    "Identifier": "LoadingScreen_LoadsInto_Orbit",
+    "Text": "在轨状态"
+  },
+  {
+    "Identifier": "LoadingScreen_LoadsInto_Pad",
+    "Text": "发射台"
+  },
+  {
+    "Identifier": "LoadingScreen_LoadsInto_Failures",
+    "Text": "随机故障"
+  },
+  {
+    "Identifier": "LoadingScreen_LoadsInto_Failures_No",
+    "Text": "否"
+  },
+  {
+    "Identifier": "LoadingScreen_LoadsInto_Failures_Yes",
+    "Text": "是，{0}%/周期"
+  },
+  {
+    "Identifier": "LoadingScreen_Program_Mercury",
+    "Text": "水星计划"
+  },
+  {
+    "Identifier": "LoadingScreen_Program_Gemini",
+    "Text": "双子座计划"
+  },
+  {
+    "Identifier": "LoadingScreen_Program_Apollo",
+    "Text": "阿波罗计划"
+  },
+  {
+    "Identifier": "LoadingScreen_Program_STS",
+    "Text": "航天飞机"
+  },
+  {
+    "Identifier": "LoadingScreen_Program_GeminiLV",
+    "Text": "双子座-泰坦 II"
+  },
+  {
+    "Identifier": "LoadingScreen_Program_ApolloLV",
+    "Text": "土星 5 号"
+  },
+  {
+    "Identifier": "LoadingScreen_STSLV",
+    "Text": "STS"
+  },
+  {
+    "Identifier": "LoadingScreen_RedstoneLV",
+    "Text": "水星-红石"
+  },
+  {
+    "Identifier": "LoadingScreen_AtlasLV",
+    "Text": "水星-宇宙神"
+  },
+  {
+    "Identifier": "Settings_VirtualReality_VRCursorPitchOffset",
+    "Text": "VR 鼠标指针俯仰偏移"
+  },
+  {
+    "Identifier": "RealismSettings_DisableCameraShake",
+    "Text": "禁用视角晃动"
+  },
+  {
+    "Identifier": "RealismSettings_DisableCameraShakeDesc",
+    "Text": "此选项将禁用所有座舱内的视角晃动效果。"
+  },
+  {
+    "Identifier": "RealismSettings_SimplifiedORDEAL",
+    "Text": "启用简化版 ORDEAL"
+  },
+  {
+    "Identifier": "RealismSettings_SimplifiedORDEALDesc",
+    "Text": "指令舱和登月舱中的 ORDEAL 拥有两种模式：ORB RATE（轨道速率）和 INERTIAL（惯性）。INERTIAL 会在 FDAI 上显示当前的 IMU/GDC 姿态，而 ORB RATE 会在 FDAI 上显示当地垂线当地水平 (LVLH) 姿态。\n\n此设置会在 ORDEAL 置于 ORB RATE 时启用简化的 ORDEAL 逻辑，临时调整 IMU/GDC 惯性平台以匹配 LVLH；当 ORDEAL 切回 INERTIAL 模式时，已调整的 IMU/GDC 平台会恢复为原有设置。\n这使得自动机动与姿态能够与所选 ORDEAL 模式对齐。\n部分学院课程默认此选项为开启状态。\n若将其关闭，ORDEAL 将仅调整 FDAI 姿态球显示，而不会影响 IMU/GDC 的实际定向。这意味着所有姿态数据、自动机动和目标瞄准都将基于 IMU，ORB RATE 模式仅作视觉参考。这是最拟真的选项，建议熟悉 IMU、REFSMMAT、P52 与姿态控制的玩家将其关闭，并同时关闭“启用顺行自动旋转”拟真设置。"
+  },
+  {
+    "Identifier": "GameTips_Tip17",
+    "Text": "按 SHIFT+M 可打开飞行文档界面，在游戏内直接阅读手册并使用内置浏览器打开 PDF 或网页等资料。"
+  },
+  {
+    "Identifier": "GameTips_Tip18",
+    "Text": "建议先彻底掌握水星计划，再开始双子座计划；学会双子座的交会与对接后，再挑战阿波罗计划。这样能循序渐进地了解游戏机制与真实航天技术的发展历程。"
+  },
+  {
+    "Identifier": "GameTips_Tip19",
+    "Text": "《Apollo By The Numbers》一书（链接位于阿波罗飞行文档浏览器中，按 SHIFT+M 打开）是规划点火或查找 LOI 参数时的绝佳参考资料。"
+  },
+  {
+    "Identifier": "GameTips_Tip20",
+    "Text": "你可以在游戏 AppData 目录下的 LoadingImages 文件夹中替换或添加图片，从而自定义加载画面。"
+  },
+  {
+    "Identifier": "GameTips_Tip21",
+    "Text": "座舱内某些区域光线太暗或需要额外照明？你可以随时按 [F] 开关手电筒，方便在暗处查看。"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson9Full",
+    "Text": "第 9B 课 - 大气层再入（完整版）"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson18",
+    "Text": "第 18 课 - 探月返回再入（完整版）"
+  },
+  {
+    "Identifier": "RealismSettings_MissionCompleteAutoPopup",
+    "Text": "自动弹出任务完成界面"
+  },
+  {
+    "Identifier": "RealismSettings_MissionCompleteAutoPopupDesc",
+    "Text": "开启此项后，在完成任务或溅落时将自动弹出任务完成界面。若禁用，你可以按 ESC -> 结束会话来手动调出。"
+  },
+  {
+    "Identifier": "Settings_VirtualReality_HandControllerTiltOffsetPitch",
+    "Text": "运动控制器/手部俯仰倾角偏移"
+  },
+  {
+    "Identifier": "Settings_VirtualReality_HandControllerPositionOffset",
+    "Text": "运动控制器/手部位置偏移"
+  },
+  {
+    "Identifier": "Settings_VirtualReality_HandControllerPositionOffset_X",
+    "Text": "X"
+  },
+  {
+    "Identifier": "Settings_VirtualReality_HandControllerPositionOffset_Y",
+    "Text": "Y"
+  },
+  {
+    "Identifier": "Settings_VirtualReality_HandControllerPositionOffset_Z",
+    "Text": "Z"
+  },
+  {
+    "Identifier": "MissionsMenu_FlightPlanMode",
+    "Text": "飞行计划模式"
+  },
+  {
+    "Identifier": "Settings_UDPDataRate",
+    "Text": "UDP 数据包发送速率（包/秒）"
+  },
+  {
+    "Identifier": "Academy_Gemini_EntryVideo",
+    "Text": "视频：离轨与再入"
+  },
+  {
+    "Identifier": "RealismSettings_DisableLensFlare",
+    "Text": "禁用镜头光晕"
+  },
+  {
+    "Identifier": "RealismSettings_DisableLensFlareDesc",
+    "Text": "此选项将禁用镜头光晕效果，并将太阳渲染为明亮的光斑。"
+  },
+  {
+    "Identifier": "MainMenuItem_DevMessage",
+    "Text": "开发者寄语"
+  },
+  {
+    "Identifier": "RealismSettings_StopCockpitCamOnBorder",
+    "Text": "限制视角移动在座舱内部"
+  },
+  {
+    "Identifier": "RealismSettings_StopCockpitCamOnBorderDesc",
+    "Text": "当视角触及座舱舱壁时停止移动，防止镜头穿出座舱内部。"
+  },
+  {
+    "Identifier": "RealismSettings_StarIdentifyHelper",
+    "Text": "启用恒星识别辅助"
+  },
+  {
+    "Identifier": "RealismSettings_StarIdentifyHelperDesc",
+    "Text": "显示视觉标记以帮助你识别恒星。AGC 中存储的恒星将以蓝色光环高亮标出。"
+  },
+  {
+    "Identifier": "Settings_CameraSettings",
+    "Text": "视角设置"
+  },
+  {
+    "Identifier": "Settings_CameraSettings_DefaultFoV",
+    "Text": "默认视场角 (FoV)"
+  },
+  {
+    "Identifier": "CameraSettings_InvertExternalViewXAxis",
+    "Text": "外部视角：鼠标环视时反转 X 轴"
+  },
+  {
+    "Identifier": "RealismSettings_ApolloCustomColorTint",
+    "Text": "阿波罗：面板集成背光采用冰蓝色调"
+  },
+  {
+    "Identifier": "RealismSettings_ApolloCustomColorTintDesc",
+    "Text": "阿波罗面板原有的集成背光为白色。启用此设置后会将其替换为略带冰蓝色的色调。"
+  },
+  {
+    "Identifier": "Settings_TileSetStreamingPath",
+    "Text": "包含地景图块集的文件夹绝对路径："
+  },
+  {
+    "Identifier": "Settings_SkipIntro",
+    "Text": "跳过开场过场动画"
+  },
+  {
+    "Identifier": "Settings_GeneralHeader",
+    "Text": "常规"
+  },
+  {
+    "Identifier": "Academy_CSM_Lesson19",
+    "Text": "第 19 课 - 舱内日常维护"
+  },
+  {
+    "Identifier": "RealismSettings_AdvancedOBCMode",
+    "Text": "双子座：拟真车载计算机模式"
+  },
+  {
+    "Identifier": "RealismSettings_AdvancedOBCMode_Desc",
+    "Text": "启用拟真的双子座车载计算机 (OBC) 模式，必须按照真实操作规程加载计算机模块。警告：建议有经验的双子座乘组使用，因为这会改变 OBC 模块的加载方式与程序运行方式，操作时需对标准检查单作一定调整。"
+  },
+  {
+    "Identifier": "Settings_LaunchPad",
+    "Text": "发射台地形纹理"
+  },
+  {
+    "Identifier": "Settings_LaunchPad_Off",
+    "Text": "禁用精细发射台地形纹理，仅渲染空白表面。"
+  },
+  {
+    "Identifier": "Settings_LaunchPad_Min",
+    "Text": "渲染基础地形纹理，并使用空白表面替代高分辨率图块。"
+  },
+  {
+    "Identifier": "Settings_LaunchPad_Low",
+    "Text": "渲染基础地形纹理，并流式加载紧邻周边区域的高分辨率图块。"
+  },
+  {
+    "Identifier": "Settings_LaunchPad_High",
+    "Text": "渲染基础地形纹理，并正常流式加载所有高分辨率图块。"
   }
 ]

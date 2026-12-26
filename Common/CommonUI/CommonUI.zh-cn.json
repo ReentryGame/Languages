@@ -46,7 +46,8 @@
   {
     "Identifier": "InGameMenu_Failures",
     "Text": "失效"
-  },{
+  },
+  {
     "Identifier": "InGameMenu_Audio",
     "Text": "音频"
   },
@@ -115,6 +116,10 @@
     "Text": "日志"
   },
   {
+    "Identifier": "MissionPad_VR",
+    "Text": "VR"
+  },
+  {
     "Identifier": "AudioMenu_Title",
     "Text": "音频设置"
   },
@@ -181,5 +186,201 @@
   {
     "Identifier": "Button_Clear",
     "Text": "清除"
+  },
+  {
+    "Identifier": "Settings_UIScale",
+    "Text": "界面缩放"
+  },
+  {
+    "Identifier": "Settings_UIScaleDesc",
+    "Text": "用户界面的缩放比例。"
+  },
+  {
+    "Identifier": "Debrief_End",
+    "Text": "结束任务"
+  },
+  {
+    "Identifier": "Debrief_Resume",
+    "Text": "继续任务"
+  },
+  {
+    "Identifier": "Debrief_Reload",
+    "Text": "重新载入任务"
+  },
+  {
+    "Identifier": "MissionPad_RunChecklist",
+    "Text": "RUN："
+  },
+  {
+    "Identifier": "MissionPad_CloseChecklist",
+    "Text": "< 返回"
+  },
+  {
+    "Identifier": "MissionPad_EditChecklist",
+    "Text": "编辑"
+  },
+  {
+    "Identifier": "Debrief_Title",
+    "Text": "任务总结"
+  },
+  {
+    "Identifier": "Debrief_Goals",
+    "Text": "任务目标"
+  },
+  {
+    "Identifier": "Debrief_Accomplished",
+    "Text": "任务完成"
+  },
+  {
+    "Identifier": "Debrief_NotAccomplished",
+    "Text": "任务未完成"
+  },
+  {
+    "Identifier": "Debrief_KeyMoments",
+    "Text": "关键时刻"
+  },
+  {
+    "Identifier": "LoadingPanelState",
+    "Text": "正在载入面板状态"
+  },
+  {
+    "Identifier": "TimeToLaunch",
+    "Text": "距离发射 T"
+  },
+  {
+    "Identifier": "TimeScale",
+    "Text": "时间倍率"
+  },
+  {
+    "Identifier": "Paused",
+    "Text": "已暂停"
+  },
+  {
+    "Identifier": "ViewSelector_Photocamera",
+    "Text": "照相机"
+  },
+  {
+    "Identifier": "Debrief_KPI_MaxVel",
+    "Text": "最大速度"
+  },
+  {
+    "Identifier": "Debrief_KPI_MaxAlt",
+    "Text": "最大高度"
+  },
+  {
+    "Identifier": "Debrief_KPI_MaxGs",
+    "Text": "最大过载"
+  },
+  {
+    "Identifier": "Debrief_KPI_AscentAltitude",
+    "Text": "上升高度"
+  },
+  {
+    "Identifier": "Debrief_KPI_FuelConsumption",
+    "Text": "燃料消耗"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Splashdown",
+    "Text": "溅落"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Abort",
+    "Text": "中止"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_InsertionData",
+    "Text": "入轨（{0} nmi x {1} nmi，倾角 {2}°）"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Ignition",
+    "Text": "点火"
+  },
+  {
+    "Identifier": "CrewMembers_Cockpit_Fun",
+    "Text": "趣味物品"
+  },
+  {
+    "Identifier": "CrewMembers_Cockpit_Fun_Photo1",
+    "Text": "照片：photo1.png"
+  },
+  {
+    "Identifier": "CrewMembers_Cockpit_Fun_Photo2",
+    "Text": "照片：photo2.png"
+  },
+  {
+    "Identifier": "CrewMembers_Cockpit_Fun_Photo3",
+    "Text": "照片：photo3.png"
+  },
+  {
+    "Identifier": "CrewMembers_ToggleAllCockpitEq",
+    "Text": "全部隐藏"
+  },
+  {
+    "Identifier": "CrewMembers_TogglePADs",
+    "Text": "座舱内 PAD"
+  },
+  {
+    "Identifier": "SlowMode",
+    "Text": "慢速模式"
+  },
+  {
+    "Identifier": "RetroburnPlanner_Title",
+    "Text": "制动点火规划器"
+  },
+  {
+    "Identifier": "RetroburnPlanner_Hours",
+    "Text": "时"
+  },
+  {
+    "Identifier": "RetroburnPlanner_Minutes",
+    "Text": "分"
+  },
+  {
+    "Identifier": "RetroburnPlanner_Seconds",
+    "Text": "秒"
+  },
+  {
+    "Identifier": "RetroburnPlanner_EstimatedLandingLocation",
+    "Text": "预计着陆位置"
+  },
+  {
+    "Identifier": "RetroburnPlanner_Lat",
+    "Text": "纬度"
+  },
+  {
+    "Identifier": "RetroburnPlanner_Long",
+    "Text": "经度"
+  },
+  {
+    "Identifier": "SaveState_Body_Limitation_Gemini",
+    "Text": "\n限制说明 (1.0)：\n- 在已规划点火与执行点火之间保存状态：请求规划点火后，请先完成该点火再保存，否则需重新规划。"
+  },
+  {
+    "Identifier": "SaveState_Body_Limitation_Apollo",
+    "Text": "\n限制说明 (1.0)：\n- 在已规划点火与执行点火之间保存状态：请求规划点火后，请先完成该点火再保存，否则需重新规划。\n- 在已执行 TEI 点火与进入地球 SOI 之间保存状态。"
+  },
+  {
+    "Identifier": "Debrief_Failure",
+    "Text": "故障："
+  },
+  {
+    "Identifier": "MissionPad_DragToReposition",
+    "Text": "拖动以调整位置"
+  },
+  {
+    "Identifier": "MissionPad_DragToRepositionVertical",
+    "Text": "拖\n动\n以\n调\n整\n位\n置"
+  },
+  {
+    "Identifier": "VR_ToggleCurrentObjective",
+    "Text": "切换当前目标显示"
+  },
+  {
+    "Identifier": "VR_TriggerAbort",
+    "Text": "中止"
+  },
+  {
+    "Identifier": "VR_ToggleMissionPad",
+    "Text": "开关任务膝板"
   }
 ]

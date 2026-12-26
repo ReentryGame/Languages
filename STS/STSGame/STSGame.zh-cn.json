@@ -1,0 +1,230 @@
+[
+  {
+    "Identifier": "BurnPlanner_BurnData_TIG",
+    "Text": "TIG"
+  },
+  {
+    "Identifier": "BurnPlanner_BurnData_TimeToIgnition",
+    "Text": "距离点火时间"
+  },
+  {
+    "Identifier": "BurnPlanner_BurnData_EstBurnT",
+    "Text": "预计点火时长"
+  },
+  {
+    "Identifier": "BurnPlanner_EIFlightPath",
+    "Text": "再入界面 (EI) 飞行航迹角：\n{0}°"
+  },
+  {
+    "Identifier": "BurnPlanner_TimeToEI",
+    "Text": "距离 EI 时间：\n{0}"
+  },
+  {
+    "Identifier": "BurnPlanner_VelAtEI",
+    "Text": "EI 速度：\n{0} fps"
+  },
+  {
+    "Identifier": "BurnPlanner_EI_MET",
+    "Text": "MET：\n{0}"
+  },
+  {
+    "Identifier": "BurnPlanner_DistToRunway",
+    "Text": "EI 至跑道距离：\n{0} nmi"
+  },
+  {
+    "Identifier": "RadioCommMenu_RadioCheck",
+    "Text": "无线电检查"
+  },
+  {
+    "Identifier": "RadioCommMenu_BurnPlanner",
+    "Text": "点火规划器"
+  },
+  {
+    "Identifier": "RadioCommMenu_CrewOps",
+    "Text": "乘组操作"
+  },
+  {
+    "Identifier": "ViewSelector_CommandersSeat",
+    "Text": "指令长座位"
+  },
+  {
+    "Identifier": "ViewSelector_MidConsole",
+    "Text": "中央控制台"
+  },
+  {
+    "Identifier": "ViewSelector_PilotSeat",
+    "Text": "驾驶员座位"
+  },
+  {
+    "Identifier": "ViewSelector_OverheadLeft",
+    "Text": "左顶部面板"
+  },
+  {
+    "Identifier": "ViewSelector_OverheadRight",
+    "Text": "右顶部面板"
+  },
+  {
+    "Identifier": "ViewSelector_CommanderWindow",
+    "Text": "指令长舷窗"
+  },
+  {
+    "Identifier": "ViewSelector_OrbitStation",
+    "Text": "轨道工作站"
+  },
+  {
+    "Identifier": "ViewSelector_MissionStation",
+    "Text": "任务工作站"
+  },
+  {
+    "Identifier": "MissionObjective_None",
+    "Text": "无。"
+  },
+  {
+    "Identifier": "MissionObjective_HoldCountdown",
+    "Text": "点击 HOLD COUNTDOWN（暂停倒计时）。"
+  },
+  {
+    "Identifier": "MissionObjective_ResumeCountdown",
+    "Text": "点击 RESUME COUNTDOWN（恢复倒计时）。"
+  },
+  {
+    "Identifier": "MissionObjective_RogerToProceed",
+    "Text": "准备好继续任务时，请点击 {0}。"
+  },
+  {
+    "Identifier": "MissionObjective_RogerToProceedDefault",
+    "Text": "准备好继续任务时，请点击 ROGER（收到）。"
+  },
+  {
+    "Identifier": "MissionObjective_UmbilicalDisconnect",
+    "Text": "等待起飞。"
+  },
+  {
+    "Identifier": "MissionObjective_CompletePanelConfiguration",
+    "Text": "完成面板配置。"
+  },
+  {
+    "Identifier": "MissionObjective_ExecuteChecklistName_ProjectName_String1",
+    "Text": "完成 ID 为 {0} 的检查单。"
+  },
+  {
+    "Identifier": "MissionObjective_ExecuteChecklistComplete",
+    "Text": "完成该检查单。"
+  },
+  {
+    "Identifier": "MissionObjective_AltitudeGreater_Value1",
+    "Text": "达到大于 {0} km 的高度。"
+  },
+  {
+    "Identifier": "MissionObjective_AltitudeLess_Value1",
+    "Text": "达到小于 {0} km 的高度。"
+  },
+  {
+    "Identifier": "MissionObjective_IsAtRadioStation_String1",
+    "Text": "进入地面测控站 {0} 的通信范围。"
+  },
+  {
+    "Identifier": "MissionObjective_Longitude_Between_Value1_Value2",
+    "Text": "到达经度 {0} 至 {1} 度之间。"
+  },
+  {
+    "Identifier": "MissionObjective_Latitude_Between_Value1_Value2",
+    "Text": "到达纬度 {0} 至 {1} 度之间。"
+  },
+  {
+    "Identifier": "MissionObjective_State_Dot05GDetected",
+    "Text": "等待初始大气阻力 (0.05G)。"
+  },
+  {
+    "Identifier": "MissionObjective_State_InHiDragZone",
+    "Text": "等待大气层再入开始。"
+  },
+  {
+    "Identifier": "MissionObjective_State_OutsideHighDragZone",
+    "Text": "穿过大气层高阻区。"
+  },
+  {
+    "Identifier": "MissionObjective_Altitude_Landing_Feet_LessThan_Value1",
+    "Text": "下降至低于 {0} 英尺的高度。"
+  },
+  {
+    "Identifier": "MissionObjective_ApAbove_Value1",
+    "Text": "将远地点 (Ap) 抬升至 {0} nmi 以上。"
+  },
+  {
+    "Identifier": "MissionObjective_PeAbove_Value1",
+    "Text": "将近地点 (Pe) 抬升至 {0} nmi 以上。"
+  },
+  {
+    "Identifier": "MissionObjective_IsInclination_Value1_ThresholdValue2",
+    "Text": "达到 {0} 轨道倾角，容差为 +/- {1}"
+  },
+  {
+    "Identifier": "MissionObjective_InertialVelocity_GreaterThan_Value1",
+    "Text": "达到大于 {0} 的惯性速度。"
+  },
+  {
+    "Identifier": "MissionObjective_State_LandingAreaGuidance_Value1",
+    "Text": "进入着陆阶段：{0}。"
+  },
+  {
+    "Identifier": "MissionObjective_GForces_GreaterThan_Value1",
+    "Text": "等待过载超过 {0}。"
+  },
+  {
+    "Identifier": "MissionObjective_InertialVelocity_LessThan_Value1",
+    "Text": "达到小于 {0} 的惯性速度。"
+  },
+  {
+    "Identifier": "MissionObjective_VRelVelocity_GreaterThan_Value1",
+    "Text": "达到大于 {0} 的相对速度 (Vrel)。"
+  },
+  {
+    "Identifier": "MissionObjective_VRelVelocity_LessThan_Value1",
+    "Text": "达到小于 {0} 的相对速度 (Vrel)。"
+  },
+  {
+    "Identifier": "MissionObjective_Separation_SRBs",
+    "Text": "等待固体火箭助推器 (SRB) 分离。"
+  },
+  {
+    "Identifier": "MissionObjective_Separation_ET",
+    "Text": "等待外贮箱 (ET) 分离。"
+  },
+  {
+    "Identifier": "MissionObjective_CompleteMPSDump",
+    "Text": "等待 MPS 推进剂排放完成。"
+  },
+  {
+    "Identifier": "MissionObjective_State_MECO",
+    "Text": "等待主发动机熄火 (MECO)。"
+  },
+  {
+    "Identifier": "MissionObjective_State_Landing",
+    "Text": "飞向着陆区。"
+  },
+  {
+    "Identifier": "MissionObjective_State_OMS_Both_EnginesBurning_Equals_Bool1",
+    "Text": "双侧 OMS 发动机同时点火：{0}。"
+  },
+  {
+    "Identifier": "MissionObjective_State_PayloadBayDoors_IsOpen",
+    "Text": "打开有效载荷舱门。"
+  },
+  {
+    "Identifier": "MissionObjective_State_PayloadBayDoors_IsClosed",
+    "Text": "关闭有效载荷舱门。"
+  },
+  {
+    "Identifier": "MissionObjective_IsGPCId_Value1_RunningOPS_Value2",
+    "Text": "在 GPC ID {0} 上运行 OPS {1}。"
+  },
+  {
+    "Identifier": "Payload_Title",
+    "Text": "有效载荷监视器"
+  },
+  {
+    "Identifier": "CommTools_EndEffectorCapture",
+    "Text": "EE：捕获"
+  }
+]
