@@ -236,10 +236,6 @@
     "Text": "{0}, 发火管测试完成. 分离指示灯亮起."
   },
   {
-    "Identifier": "Cockpit_SquibTestComplete",
-    "Text": "{0}, 发火管测试完成. 分离指示灯亮起."
-  },
-  {
     "Identifier": "Cockpit_AbortSquibTestFailed",
     "Text": "{0}, 分离和发火管功能测试成功."
   },
@@ -298,10 +294,6 @@
   {
     "Identifier": "MissionObjective_Separation_Adapter",
     "Text": "分离对阶段."
-  },
-  {
-    "Identifier": "MissionObjective_Separation_Retro",
-    "Text": "等待减速引擎分离"
   },
   {
     "Identifier": "MissionObjective_CompletePanelConfiguration",
@@ -390,10 +382,6 @@
   {
     "Identifier": "MissionObjective_State_MainDeploy",
     "Text": "等待主要设置."
-  },
-  {
-    "Identifier": "MissionObjective_State_InHiDragZone",
-    "Text": "等待进入大气层."
   },
   {
     "Identifier": "MissionObjective_State_InHiDragZone",
@@ -502,5 +490,281 @@
   {
     "Identifier": "RadioCommReq_ResumeCountdownButtonLabel",
     "Text": "暂停倒计时"
+  },
+  {
+    "Identifier": "CommReq_RequestCircPe",
+    "Text": "Pe\n圆轨"
+  },
+  {
+    "Identifier": "CommReq_RequestCircAp",
+    "Text": "Ap\n圆轨"
+  },
+  {
+    "Identifier": "CommReq_RequestRndz",
+    "Text": "交会"
+  },
+  {
+    "Identifier": "CommReq_ToggleTHC",
+    "Text": "切换\nTHC"
+  },
+  {
+    "Identifier": "CommReq_RequestBurnAndMissionTools",
+    "Text": "任务工具"
+  },
+  {
+    "Identifier": "MissionTools_Title",
+    "Text": "需要什么协助？"
+  },
+  {
+    "Identifier": "MissionTools_Ground",
+    "Text": "地面控制"
+  },
+  {
+    "Identifier": "MissionTools_RequestBurns",
+    "Text": "请求点火规划"
+  },
+  {
+    "Identifier": "MissionTools_Forms",
+    "Text": "表格/记录纸"
+  },
+  {
+    "Identifier": "MissionTools_DataForms",
+    "Text": "数据表格与图表"
+  },
+  {
+    "Identifier": "MissionTools_Cockpit",
+    "Text": "座舱"
+  },
+  {
+    "Identifier": "MissionTools_CockpitFunctions",
+    "Text": "座舱功能"
+  },
+  {
+    "Identifier": "MissionTools_DataFormsPage_Charts",
+    "Text": "图表"
+  },
+  {
+    "Identifier": "MissionTools_DataFormsPage_RndzPlot",
+    "Text": "交会曲线图：双子座/阿金纳"
+  },
+  {
+    "Identifier": "MissionTools_DataFormsPage_DataForms",
+    "Text": "数据表格"
+  },
+  {
+    "Identifier": "MissionTools_DataFormsPage_DataFormsDesc",
+    "Text": "表格\n这些选项将打开包含所选表格的界面。你可以使用铅笔工具在表格上填写并记录数据。"
+  },
+  {
+    "Identifier": "MissionTools_DataFormsPage_OpenCatchUpPadForm",
+    "Text": "追赶机动 PAD"
+  },
+  {
+    "Identifier": "MissionTools_DataFormsPage_TextSheets",
+    "Text": "记录纸\n各类记录纸可用于记笔记、绘图和收集数据。"
+  },
+  {
+    "Identifier": "MissionTools_DataFormsPage_OpenBlankPaper",
+    "Text": "空白记录纸"
+  },
+  {
+    "Identifier": "MissionTools_PADs_Title",
+    "Text": "预先建议数据 (PAD)"
+  },
+  {
+    "Identifier": "MissionTools_PADs_CircBurns",
+    "Text": "轨道圆化点火\n这些 PAD 用于规划在 Ap 或 Pe 处进行的轨道圆化点火。"
+  },
+  {
+    "Identifier": "MissionTools_PADs_RequestCircPeBurn",
+    "Text": "请求 Pe 轨道圆化点火"
+  },
+  {
+    "Identifier": "MissionTools_PADs_RequestCircApBurn",
+    "Text": "请求 Ap 轨道圆化点火"
+  },
+  {
+    "Identifier": "MissionTools_PADs_Rendezvous",
+    "Text": "交会点火\n交会点火要求你处于圆形轨道。在圆形轨道上请求交会点火时，系统将规划一次与目标航天器交会的点火。完成初始交会点火后，请请求对应的轨道圆化点火以最终完成交会。"
+  },
+  {
+    "Identifier": "MissionTools_PADs_RequestRendezvous",
+    "Text": "请求交会点火"
+  },
+  {
+    "Identifier": "MissionTools_PADs_PlaneChange",
+    "Text": "变轨倾角点火\n改变轨道倾角的点火将在升交点或降交点（由南向北或由北向南穿越赤道时）进行。系统会选择速度较小的交点来规划达到下方设定目标倾角所需的 ΔV。\n1) 输入你希望达到的轨道倾角\n2) 请求变轨倾角 (PLANE CHANGE) 机动"
+  },
+  {
+    "Identifier": "MissionTools_PADs_PlaneChangeInc",
+    "Text": "目标轨道倾角"
+  },
+  {
+    "Identifier": "MissionTools_PADs_RequestPlaneChange",
+    "Text": "请求变轨倾角点火"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_Title",
+    "Text": "座舱设备"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_ToggleOptics",
+    "Text": "开关光学瞄准镜"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_ToggleGT3FlightPlan",
+    "Text": "开关 GT-3：飞行计划"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_ToggleSandwitch",
+    "Text": "开关 GT-3：咸牛肉三明治"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_DET",
+    "Text": "数字事件计时器 (DET)"
+  },
+  {
+    "Identifier": "MissionTools_CockpitEq_ResetDET",
+    "Text": "重置事件计时器"
+  },
+  {
+    "Identifier": "Debrief_KPI_CryoO2",
+    "Text": "低温液氧"
+  },
+  {
+    "Identifier": "Debrief_KPI_CryoH2",
+    "Text": "低温液氢"
+  },
+  {
+    "Identifier": "Debrief_KPI_O2SecT1",
+    "Text": "氧气：辅助箱 1"
+  },
+  {
+    "Identifier": "Debrief_KPI_O2SecT2",
+    "Text": "氧气：辅助箱 2"
+  },
+  {
+    "Identifier": "Debrief_KPI_PropOAMS",
+    "Text": "推进剂：OAMS"
+  },
+  {
+    "Identifier": "Debrief_KPI_PropRCSA",
+    "Text": "推进剂：RCS A"
+  },
+  {
+    "Identifier": "Debrief_KPI_PropRCSB",
+    "Text": "推进剂：RCS B"
+  },
+  {
+    "Identifier": "Debrief_KPI_FuelConsumption_OAMS",
+    "Text": "OAMS"
+  },
+  {
+    "Identifier": "Debrief_KPI_FuelConsumption_RCS",
+    "Text": "RCS"
+  },
+  {
+    "Identifier": "Debrief_KPI_Descent",
+    "Text": "下降阶段"
+  },
+  {
+    "Identifier": "Debrief_KPI_GLoad",
+    "Text": "过载 (G)"
+  },
+  {
+    "Identifier": "Debrief_KPI_Altitude",
+    "Text": "高度"
+  },
+  {
+    "Identifier": "Debrief_KPI_Orbit",
+    "Text": "轨道"
+  },
+  {
+    "Identifier": "Debrief_KPI_OrbitAp",
+    "Text": "Ap"
+  },
+  {
+    "Identifier": "Debrief_KPI_OrbitPe",
+    "Text": "Pe"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_Ejected",
+    "Text": "已弹射逃生"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_EI",
+    "Text": "再入界面（400000 英尺高度）"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_DockAgena",
+    "Text": "已与阿金纳对接"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_UndockAgena",
+    "Text": "已与阿金纳分离解锁"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_AgenaPPA",
+    "Text": "阿金纳 PPA：已点火"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_MainChute",
+    "Text": "主降落伞展开"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_DrogueChute",
+    "Text": "引导伞展开"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_EVAStart",
+    "Text": "开始舱外活动 (EVA)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_EVAEnd",
+    "Text": "结束舱外活动 (EVA)"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RetroNo1",
+    "Text": "1 号制动火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RetroNo2",
+    "Text": "2 号制动火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RetroNo3",
+    "Text": "3 号制动火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_RetroNo4",
+    "Text": "4 号制动火箭"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_StagingTitanI",
+    "Text": "级间分离：泰坦一级"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_StagingTitanII",
+    "Text": "级间分离：泰坦二级"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_StagingAdapter",
+    "Text": "级间分离：适配段"
+  },
+  {
+    "Identifier": "Debrief_KeyMoment_StagingRetro",
+    "Text": "级间分离：制动段"
+  },
+  {
+    "Identifier": "BurnUplinkBrief",
+    "Text": "DCS 上行简报：点火时间为 {0}，ΔV 为 {1} ft/s。"
+  },
+  {
+    "Identifier": "RetroburnPlanner_GeminiTimeSet",
+    "Text": "制动程序时间已设为 {0}。"
+  },
+  {
+    "Identifier": "MissionTools_PADs_RequestTPI",
+    "Text": "请求 ΔVi/TPI 点火"
   }
 ]
